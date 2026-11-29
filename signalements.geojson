@@ -16464,13 +16464,59 @@
         "source": "CD44",
         "gestionnaire": "CD44",
         "route": "Bacs de Loire",
+        "commune": "Liaison : Basse-Indre / Indret",
+        "type_coupure": "Ravitaillement",
+        "cause": "Bacs de Loire",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Arrêt cause Ravitaillement",
+        "date_heure": "29-11-2026 15:04:13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2291506070962777,
+          47.43706984191708
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "D21 / Mésanger",
+        "commune": "Pannecé / Mésanger",
+        "type_coupure": "Aménagement de chaussée",
+        "cause": "Chantier",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Aménagement de chaussée",
+        "date_heure": "29-11-2026 11:37:03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6743617405076974,
+          47.19644470749437
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "Bacs de Loire",
         "commune": "Liaison : Couëron / Le Pellerin",
         "type_coupure": "Autre",
         "cause": "Bacs de Loire",
         "priorite": "Moyenne",
         "statut": "Actif",
         "description": "Arrêt cause Manoeuvre SDIS",
-        "date_heure": "29-11-2026 09:00:00"
+        "date_heure": "29-11-2026 11:36:14"
       }
     },
     {
@@ -27516,12 +27562,12 @@
     }
   ],
   "metadata": {
-    "generated": "2026-11-29T09:54:22.834Z",
+    "generated": "2026-11-29T18:32:11.636Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 407,
+    "total_count": 409,
     "sources": {
       "grist_35": 89,
-      "cd44": 19,
+      "cd44": 21,
       "rennes_metropole": 100
     }
   }
