@@ -16731,52 +16731,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.327174694142091,
-          47.608398240123094
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "D14 / Grand-Auverné",
-        "commune": "Moisdon-la-Rivière / Grand-Auverné",
-        "type_coupure": "Aménagement de chaussée",
-        "cause": "Chantier",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Aménagement de chaussée",
-        "date_heure": "03-12-2026 08:07:57"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.180571569155055,
-          47.302389401571546
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "D213 / Pont de Saint-Nazaire",
-        "commune": "St-Brevin vers St-Nazaire",
-        "type_coupure": "Entretien courant",
-        "cause": "Chantier",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Travaux d'entretien courant",
-        "date_heure": "02-12-2026 15:26:48"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.2390936646236443,
           47.43591825915341
         ]
@@ -30562,12 +30516,12 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-05T17:46:25.637Z",
+    "generated": "2026-12-05T23:51:54.893Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 497,
+    "total_count": 495,
     "sources": {
       "grist_35": 89,
-      "cd44": 29,
+      "cd44": 27,
       "rennes_metropole": 100
     }
   }
