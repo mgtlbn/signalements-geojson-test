@@ -16455,29 +16455,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.334413960381122,
-          47.33468853000196
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "D84 / Le Cellier",
-        "commune": "Ligné / Le Cellier",
-        "type_coupure": "Obstacle",
-        "cause": "Autre danger",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "poteau ENEDIS sur chaussée",
-        "date_heure": "06-12-2026 10:38:40"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.6743617405076974,
           47.19644470749437
         ]
@@ -30644,12 +30621,12 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-06T15:52:48.046Z",
+    "generated": "2026-12-06T22:38:51.223Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 501,
+    "total_count": 500,
     "sources": {
       "grist_35": 89,
-      "cd44": 28,
+      "cd44": 27,
       "rennes_metropole": 100
     }
   }
