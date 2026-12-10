@@ -16570,29 +16570,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.6743617405076974,
-          47.19644470749437
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "Bacs de Loire",
-        "commune": "Liaison : Couëron / Le Pellerin",
-        "type_coupure": "Autre",
-        "cause": "Bacs de Loire",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Arrêt cause Exercice Sécurité",
-        "date_heure": "06-12-2026 10:29:52"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.5799364362634467,
           46.961995714578926
         ]
@@ -31666,12 +31643,12 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-09T14:39:25.197Z",
+    "generated": "2026-12-10T05:30:31.249Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 541,
+    "total_count": 540,
     "sources": {
       "grist_35": 89,
-      "cd44": 22,
+      "cd44": 21,
       "rennes_metropole": 100
     }
   }
