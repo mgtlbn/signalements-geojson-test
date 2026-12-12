@@ -16455,29 +16455,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.5305179954645076,
-          47.12123308142855
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "D178 / Les Sorinières",
-        "commune": "Les Sorinières / Pont-Saint-Martin",
-        "type_coupure": "VL en panne",
-        "cause": "Autre danger",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Véhicule en panne",
-        "date_heure": "11-12-2026 11:18:01"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -2.1615693650125216,
           47.266640823223604
         ]
@@ -32785,12 +32762,12 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-11T11:40:53.114Z",
+    "generated": "2026-12-12T05:14:59.379Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 552,
+    "total_count": 551,
     "sources": {
       "grist_35": 89,
-      "cd44": 23,
+      "cd44": 22,
       "rennes_metropole": 100
     }
   }
