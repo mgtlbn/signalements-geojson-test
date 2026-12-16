@@ -16478,29 +16478,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.2291506070962777,
-          47.43706984191708
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "D21 / Mésanger",
-        "commune": "Pannecé / Mésanger",
-        "type_coupure": "Aménagement de chaussée",
-        "cause": "Chantier",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Aménagement de chaussée",
-        "date_heure": "14-12-2026 17:14:52"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.2391265750469587,
           47.43590076789928
         ]
@@ -36853,12 +36830,12 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-16T17:28:29.636Z",
+    "generated": "2026-12-16T23:30:31.116Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 672,
+    "total_count": 671,
     "sources": {
       "grist_35": 89,
-      "cd44": 19,
+      "cd44": 18,
       "rennes_metropole": 100
     }
   }
