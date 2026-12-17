@@ -16455,6 +16455,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.1614970699303178,
+          47.60619927785741
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "D163 / Le Pin",
+        "commune": "La Chapelle-Glain / Le Pin",
+        "type_coupure": "Autres",
+        "cause": "Chantier",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Autres",
+        "date_heure": "17-12-2026 13:03:41"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1555444395538734,
+          47.59068971014594
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "Autres / D163 / Le Pin",
+        "commune": "Commune",
+        "type_coupure": "Tous les véhicules",
+        "cause": "Déviation",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Déviation",
+        "date_heure": "17-12-2026 13:03:41"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.1779473310418234,
           47.296899601945
         ]
@@ -16517,52 +16563,6 @@
         "statut": "Actif",
         "description": "Déviation",
         "date_heure": "08-12-2026 08:30:56"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.1555444395538734,
-          47.59068971014594
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "Autres / D163 / Le Pin",
-        "commune": "Commune",
-        "type_coupure": "Tous les véhicules",
-        "cause": "Déviation",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Déviation",
-        "date_heure": "07-12-2026 08:30:56"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.1614970699303178,
-          47.60619927785741
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "D163 / Le Pin",
-        "commune": "La Chapelle-Glain / Le Pin",
-        "type_coupure": "Autres",
-        "cause": "Chantier",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Autres",
-        "date_heure": "07-12-2026 08:30:56"
       }
     },
     {
@@ -34243,7 +34243,7 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-17T11:27:52.357Z",
+    "generated": "2026-12-17T17:17:40.537Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
     "total_count": 594,
     "sources": {
