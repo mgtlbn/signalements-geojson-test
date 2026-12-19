@@ -16455,29 +16455,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.1663731961055563,
-          47.27978205156331
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "D213 / Pont de Saint-Nazaire",
-        "commune": "Saint-Nazaire / Saint-Brevin",
-        "type_coupure": "Vent",
-        "cause": "Vent",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Vent > 100km/h",
-        "date_heure": "19-12-2026 15:20:05"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.1045155385702243,
           47.482138328815786
         ]
@@ -35891,12 +35868,12 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-19T17:30:11.625Z",
+    "generated": "2026-12-19T20:28:36.558Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 654,
+    "total_count": 653,
     "sources": {
       "grist_35": 89,
-      "cd44": 17,
+      "cd44": 16,
       "rennes_metropole": 100
     }
   }
