@@ -16455,6 +16455,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.2391265750469587,
+          47.43590076789928
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "D25 / Mésanger",
+        "commune": "Mésanger / Couffé",
+        "type_coupure": "Entretien courant",
+        "cause": "Chantier",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Travaux d'entretien courant",
+        "date_heure": "21-12-2026 08:56:11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.1045155385702243,
           47.482138328815786
         ]
@@ -16517,29 +16540,6 @@
         "statut": "Actif",
         "description": "Travaux sur ouvrage d'art",
         "date_heure": "16-12-2026 15:43:36"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.2391265750469587,
-          47.43590076789928
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "D25 / Mésanger",
-        "commune": "Mésanger / Couffé",
-        "type_coupure": "Entretien courant",
-        "cause": "Chantier",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Travaux d'entretien courant",
-        "date_heure": "08-12-2026 08:30:56"
       }
     },
     {
@@ -16874,35 +16874,6 @@
         "statut": "Actif",
         "description": "du projet Trambus",
         "date_heure": "2026-08-08T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.676011699132303,
-            48.108464970479446
-          ],
-          [
-            -1.675356145707172,
-            48.108283256535614
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "du 2 au 8 Rue Saint-Thomas",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation interdite",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de grutage",
-        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -17381,6 +17352,166 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.809508088680192,
+            48.11952060533902
+          ],
+          [
+            -1.809677194728801,
+            48.11939813603221
+          ],
+          [
+            -1.809965839860184,
+            48.11914461900285
+          ],
+          [
+            -1.810053539678749,
+            48.11905828279225
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "4 la Croix Labbé",
+        "commune": "35131 - l'Hermitage",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-14T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.80649323384354,
+            48.11871603343192
+          ],
+          [
+            -1.806699560596601,
+            48.11875901154277
+          ],
+          [
+            -1.807101357359183,
+            48.11888160598635
+          ],
+          [
+            -1.807570966773923,
+            48.11905363436116
+          ],
+          [
+            -1.807951207320974,
+            48.11919292288884
+          ],
+          [
+            -1.808169962097381,
+            48.11925758811745
+          ],
+          [
+            -1.80833635630102,
+            48.119292418530584
+          ],
+          [
+            -1.808648822820235,
+            48.119334112746515
+          ],
+          [
+            -1.809039815524332,
+            48.11938628386808
+          ],
+          [
+            -1.809305235615295,
+            48.11943609522634
+          ],
+          [
+            -1.809508088680192,
+            48.11952060533902
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "4 la Croix Labbé",
+        "commune": "35131 - l'Hermitage",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-14T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.806381084888686,
+            48.11869267231637
+          ],
+          [
+            -1.80649323384354,
+            48.11871603343192
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-2",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "4 la Croix Labbé",
+        "commune": "35131 - l'Hermitage",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-14T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.809508088680192,
+            48.11952060533902
+          ],
+          [
+            -1.809895443907315,
+            48.1197051253513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-3",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "4 la Croix Labbé",
+        "commune": "35131 - l'Hermitage",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-14T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.678305675793537,
             48.119154689755625
           ],
@@ -17493,6 +17624,35 @@
         "statut": "Actif",
         "description": "sur réseaux ou ouvrages de fibre optique",
         "date_heure": "2026-11-26T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.661150788122839,
+            48.12849943934365
+          ],
+          [
+            -1.661248098935349,
+            48.12830469773995
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "33  Avenue de Rochester",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation alternée",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-07T00:00:00+00:00"
       }
     },
     {
@@ -17960,20 +18120,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.809508088680192,
-            48.11952060533902
+            -1.672064373490042,
+            48.10555973738534
           ],
           [
-            -1.809677194728801,
-            48.11939813603221
-          ],
-          [
-            -1.809965839860184,
-            48.11914461900285
-          ],
-          [
-            -1.810053539678749,
-            48.11905828279225
+            -1.67219472776187,
+            48.10528749405626
           ]
         ]
       },
@@ -17981,14 +18133,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "4 la Croix Labbé",
-        "commune": "35131 - l'Hermitage",
+        "route": "53 Rue Jean-Marie Duhamel",
+        "commune": "35238 - Rennes",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-14T00:00:00+00:00"
+        "description": "",
+        "date_heure": "2026-12-18T00:00:00+00:00"
       }
     },
     {
@@ -17997,48 +18149,101 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.80649323384354,
-            48.11871603343192
+            -1.723077297434702,
+            48.05022222232098
           ],
           [
-            -1.806699560596601,
-            48.11875901154277
+            -1.723455080011104,
+            48.05037669322057
           ],
           [
-            -1.807101357359183,
-            48.11888160598635
+            -1.723826308273689,
+            48.05048174309924
           ],
           [
-            -1.807570966773923,
-            48.11905363436116
+            -1.724318128768015,
+            48.05060660280044
           ],
           [
-            -1.807951207320974,
-            48.11919292288884
+            -1.725073710012036,
+            48.050798418486764
           ],
           [
-            -1.808169962097381,
-            48.11925758811745
+            -1.725429467313056,
+            48.05085506646113
           ],
           [
-            -1.80833635630102,
-            48.119292418530584
+            -1.725708051347652,
+            48.05088976580316
           ],
           [
-            -1.808648822820235,
-            48.119334112746515
+            -1.726438810769057,
+            48.05097509966605
           ],
           [
-            -1.809039815524332,
-            48.11938628386808
+            -1.726817531393666,
+            48.05099726048455
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Route de Lormandière",
+        "commune": "35066 - Chartres-de-Bretagne",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.718720320964614,
+            48.04884606602353
           ],
           [
-            -1.809305235615295,
-            48.11943609522634
+            -1.719042803625319,
+            48.04899559942408
           ],
           [
-            -1.809508088680192,
-            48.11952060533902
+            -1.719359274746801,
+            48.04910822154594
+          ],
+          [
+            -1.719691898483474,
+            48.04919540734156
+          ],
+          [
+            -1.720415626513536,
+            48.04937784245807
+          ],
+          [
+            -1.72107702173812,
+            48.049596600575974
+          ],
+          [
+            -1.722109743344602,
+            48.04986378630028
+          ],
+          [
+            -1.722574402765418,
+            48.050009233123326
+          ],
+          [
+            -1.722766177422329,
+            48.05008830272797
+          ],
+          [
+            -1.723077297434702,
+            48.05022222232098
           ]
         ]
       },
@@ -18046,14 +18251,14 @@
         "id": "rm-undefined-1",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "4 la Croix Labbé",
-        "commune": "35131 - l'Hermitage",
+        "route": "Route de Lormandière",
+        "commune": "35066 - Chartres-de-Bretagne",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-14T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -18062,12 +18267,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.806381084888686,
-            48.11869267231637
+            -1.717160698429487,
+            48.04804506182763
           ],
           [
-            -1.80649323384354,
-            48.11871603343192
+            -1.717408437347351,
+            48.048129474241705
+          ],
+          [
+            -1.717828530605485,
+            48.04836524034394
+          ],
+          [
+            -1.718720320964614,
+            48.04884606602353
           ]
         ]
       },
@@ -18075,14 +18288,14 @@
         "id": "rm-undefined-2",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "4 la Croix Labbé",
-        "commune": "35131 - l'Hermitage",
+        "route": "Route de Lormandière",
+        "commune": "35066 - Chartres-de-Bretagne",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-14T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -18091,12 +18304,48 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.809508088680192,
-            48.11952060533902
+            -1.726817531393666,
+            48.05099726048455
           ],
           [
-            -1.809895443907315,
-            48.1197051253513
+            -1.727060367511214,
+            48.0508150422828
+          ],
+          [
+            -1.727205378776808,
+            48.05066348378321
+          ],
+          [
+            -1.727275178369917,
+            48.050529224513554
+          ],
+          [
+            -1.727334402400786,
+            48.05030840179864
+          ],
+          [
+            -1.727368636355326,
+            48.05024002218097
+          ],
+          [
+            -1.727445074359476,
+            48.050134268591414
+          ],
+          [
+            -1.727600959815593,
+            48.04998581222669
+          ],
+          [
+            -1.728152713998477,
+            48.0494901938614
+          ],
+          [
+            -1.728669657506145,
+            48.04899104958896
+          ],
+          [
+            -1.728711653042571,
+            48.04889636328876
           ]
         ]
       },
@@ -18104,14 +18353,14 @@
         "id": "rm-undefined-3",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "4 la Croix Labbé",
-        "commune": "35131 - l'Hermitage",
+        "route": "Route de Lormandière",
+        "commune": "35066 - Chartres-de-Bretagne",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-14T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -18120,111 +18369,120 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.698045082439038,
-            48.13511939894517
+            -1.713432129508342,
+            48.04718286179976
           ],
           [
-            -1.698778082651468,
-            48.13478464506579
+            -1.713578497402481,
+            48.047291952095385
           ],
           [
-            -1.698969416881268,
-            48.1346941053207
+            -1.713900778541356,
+            48.0473993333913
           ],
           [
-            -1.699108494993924,
-            48.13453188119883
+            -1.714267007388575,
+            48.04752926224866
           ],
           [
-            -1.699211405604215,
-            48.13444176864689
-          ],
-          [
-            -1.699329314185891,
-            48.13439113438345
-          ],
-          [
-            -1.699979876969511,
-            48.134307284343386
-          ],
-          [
-            -1.700276624856707,
-            48.13427226960708
-          ],
-          [
-            -1.700748236111062,
-            48.13421662020757
-          ],
-          [
-            -1.700877835711348,
-            48.134201327294235
-          ],
-          [
-            -1.701489786278674,
-            48.134129114279276
-          ],
-          [
-            -1.702147422839544,
-            48.134049557225005
-          ],
-          [
-            -1.702467666460377,
-            48.13401081456299
-          ],
-          [
-            -1.70252591221606,
-            48.13400376796655
-          ],
-          [
-            -1.70260864546289,
-            48.133973658595856
-          ],
-          [
-            -1.703206741362794,
-            48.13345324596689
+            -1.714344739324154,
+            48.04756090905295
           ]
         ]
       },
       "properties": {
-        "id": "rm-undefined-0",
+        "id": "rm-undefined-4",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "sur la piste cyclable Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à l'Avenue André Malraux",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation interdite",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "",
-        "date_heure": "2024-12-31T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.692633393313618,
-            48.08768455510715
-          ],
-          [
-            -1.692652395938435,
-            48.087581161686856
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "12 Allée Simone Weil",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
+        "route": "Route de Lormandière",
+        "commune": "35066 - Chartres-de-Bretagne",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
         "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.714344739324154,
+            48.04756090905295
+          ],
+          [
+            -1.714437985506201,
+            48.04759252984801
+          ],
+          [
+            -1.714615701557097,
+            48.047639629468925
+          ],
+          [
+            -1.714954249594806,
+            48.04770885026016
+          ],
+          [
+            -1.715291890865796,
+            48.04777810822465
+          ],
+          [
+            -1.715737422869174,
+            48.047859436863575
+          ],
+          [
+            -1.716626655322792,
+            48.04800199383027
+          ],
+          [
+            -1.717160698429487,
+            48.04804506182763
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-5",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Route de Lormandière",
+        "commune": "35066 - Chartres-de-Bretagne",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.662976065501338,
+            48.03385598817428
+          ],
+          [
+            -1.662884192853289,
+            48.03377152440214
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "24 Rue de Saint-Erblon",
+        "commune": "35206 - Noyal-Châtillon-sur-Seiche",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
         "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
@@ -18574,6 +18832,1216 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.771775671220268,
+            48.15083061243249
+          ],
+          [
+            -1.771854719856875,
+            48.15079911340758
+          ],
+          [
+            -1.7718818528737,
+            48.15073626496523
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.775064931187004,
+            48.15122626536069
+          ],
+          [
+            -1.775021215449414,
+            48.151399728903314
+          ],
+          [
+            -1.77500614455284,
+            48.151486561548865
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.770902454945822,
+            48.150452481222416
+          ],
+          [
+            -1.770970394889988,
+            48.15048190137178
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-2",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.776282425588732,
+            48.15143281915665
+          ],
+          [
+            -1.776505921075403,
+            48.15139141809134
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-3",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.774624140688664,
+            48.151489573088895
+          ],
+          [
+            -1.77500614455284,
+            48.151486561548865
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-4",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.778585110105904,
+            48.15125369518476
+          ],
+          [
+            -1.778515083801315,
+            48.15134104815616
+          ],
+          [
+            -1.778485271652288,
+            48.15144080594822
+          ],
+          [
+            -1.778250829024947,
+            48.1517641966202
+          ],
+          [
+            -1.778279234059818,
+            48.1518112712566
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-5",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.774975696922185,
+            48.15122626835886
+          ],
+          [
+            -1.775064931187004,
+            48.15122626536069
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-6",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.779055542558367,
+            48.15080815185005
+          ],
+          [
+            -1.77911410653336,
+            48.15077519154407
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-7",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.770970394889988,
+            48.15048190137178
+          ],
+          [
+            -1.770970716135778,
+            48.15048204034341
+          ],
+          [
+            -1.771775671220268,
+            48.15083061243249
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-8",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.771775671220268,
+            48.15083061243249
+          ],
+          [
+            -1.772288382986587,
+            48.15103816961187
+          ],
+          [
+            -1.772593592433711,
+            48.15116172361799
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-9",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.773196005361704,
+            48.15176108904392
+          ],
+          [
+            -1.773543649221583,
+            48.15182441845244
+          ],
+          [
+            -1.773711097424141,
+            48.15182022923426
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-10",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.77193766906374,
+            48.15057864144741
+          ],
+          [
+            -1.771845871044483,
+            48.15058383799923
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-11",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.77500614455284,
+            48.151486561548865
+          ],
+          [
+            -1.775418447888464,
+            48.151478782351845
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-12",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.778029460826723,
+            48.15112199534935
+          ],
+          [
+            -1.778008365457813,
+            48.15104122363769
+          ],
+          [
+            -1.778120747868259,
+            48.15075284327576
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-13",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.772510896509182,
+            48.151318294235075
+          ],
+          [
+            -1.7726295204167,
+            48.15149096615099
+          ],
+          [
+            -1.772794878550473,
+            48.15163328582875
+          ],
+          [
+            -1.773000606021801,
+            48.15171473251423
+          ],
+          [
+            -1.773196005361704,
+            48.15176108904392
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-14",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.778120747868259,
+            48.15075284327576
+          ],
+          [
+            -1.77821853610567,
+            48.1507000191759
+          ],
+          [
+            -1.778316095574974,
+            48.15068045201336
+          ],
+          [
+            -1.778389305134898,
+            48.15068406129314
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-15",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.773574390749027,
+            48.15140300582081
+          ],
+          [
+            -1.773989409294482,
+            48.151455804269595
+          ],
+          [
+            -1.774484291084388,
+            48.15149044835653
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-16",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.773076639717153,
+            48.151294249368966
+          ],
+          [
+            -1.773345367555673,
+            48.15134923351079
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-17",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.772593592433711,
+            48.15116172361799
+          ],
+          [
+            -1.773076639717153,
+            48.151294249368966
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-18",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.777611155933971,
+            48.1512191585209
+          ],
+          [
+            -1.7775631658472,
+            48.15106566865966
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-19",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.772575568075798,
+            48.151002445875996
+          ],
+          [
+            -1.772617634644605,
+            48.15099408763847
+          ],
+          [
+            -1.773104651932861,
+            48.15105765317723
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-20",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.773104651932861,
+            48.15105765317723
+          ],
+          [
+            -1.773076639717153,
+            48.151294249368966
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-21",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.777611155933971,
+            48.1512191585209
+          ],
+          [
+            -1.778029460826723,
+            48.15112199534935
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-22",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.775632617860677,
+            48.15147561509373
+          ],
+          [
+            -1.776282425588732,
+            48.15143281915665
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-23",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.778766220796736,
+            48.15123008830675
+          ],
+          [
+            -1.778585110105904,
+            48.15125369518476
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-24",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.775632617860677,
+            48.15147561509373
+          ],
+          [
+            -1.7756278131899,
+            48.15155828836748
+          ],
+          [
+            -1.775642853235224,
+            48.15165588628935
+          ],
+          [
+            -1.775990511413875,
+            48.151753711461545
+          ],
+          [
+            -1.776061177190572,
+            48.15180490157433
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-25",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.776976698487885,
+            48.15134302652352
+          ],
+          [
+            -1.777017337695957,
+            48.15142042775442
+          ],
+          [
+            -1.777206659346658,
+            48.151458672750934
+          ],
+          [
+            -1.77757542180192,
+            48.15152554873743
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-26",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.772510896509182,
+            48.151318294235075
+          ],
+          [
+            -1.772389226305262,
+            48.15138016976085
+          ],
+          [
+            -1.772303931356107,
+            48.15141449011327
+          ],
+          [
+            -1.772215359181376,
+            48.151413428096554
+          ],
+          [
+            -1.772123525790422,
+            48.15141232644382
+          ],
+          [
+            -1.771866417694103,
+            48.15138804767724
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-27",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.775418447888464,
+            48.151478782351845
+          ],
+          [
+            -1.775632617860677,
+            48.15147561509373
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-28",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.778029460826723,
+            48.15112199534935
+          ],
+          [
+            -1.778398676922707,
+            48.15103130185731
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-29",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.778398676922707,
+            48.15103130185731
+          ],
+          [
+            -1.778928610479158,
+            48.15086235201774
+          ],
+          [
+            -1.779055542558367,
+            48.15080815185005
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-30",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.773345367555673,
+            48.15134923351079
+          ],
+          [
+            -1.773574390749027,
+            48.15140300582081
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-31",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.778398676922707,
+            48.15103130185731
+          ],
+          [
+            -1.778585110105904,
+            48.15125369518476
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-32",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.7718818528737,
+            48.15073626496523
+          ],
+          [
+            -1.77193766906374,
+            48.15057864144741
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-33",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.772593592433711,
+            48.15116172361799
+          ],
+          [
+            -1.772510896509182,
+            48.151318294235075
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-34",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.7718818528737,
+            48.15073626496523
+          ],
+          [
+            -1.772109788694211,
+            48.15074224297355
+          ],
+          [
+            -1.772155107946254,
+            48.15076902041029
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-35",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.776976698487885,
+            48.15134302652352
+          ],
+          [
+            -1.777611155933971,
+            48.1512191585209
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-36",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.776693265443605,
+            48.15137327528726
+          ],
+          [
+            -1.776976698487885,
+            48.15134302652352
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-37",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "15 Boulevard de la Duchesse Anne",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.606196656443321,
             48.0457379534534
           ],
@@ -18595,64 +20063,6 @@
         "statut": "Actif",
         "description": "base de vie et de livraison",
         "date_heure": "2026-07-02T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.630486552068731,
-            48.11402101486966
-          ],
-          [
-            -1.630229977297902,
-            48.11402008343407
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue de Rennes,Allée Lancelot du Lac, de la Rue de Rennes jusqu'au 25",
-        "commune": "35051 - Cesson-Sévigné",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de renouvellement du réseau de gaz",
-        "date_heure": "2026-09-24T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.630370661011959,
-            48.11399470828914
-          ],
-          [
-            -1.630420153005798,
-            48.11384348050556
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue de Rennes,Allée Lancelot du Lac, de la Rue de Rennes jusqu'au 25",
-        "commune": "35051 - Cesson-Sévigné",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de renouvellement du réseau de gaz",
-        "date_heure": "2026-09-24T00:00:00+00:00"
       }
     },
     {
@@ -19592,12 +21002,68 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.671501014342904,
-            48.09058441209272
+            -1.698045082439038,
+            48.13511939894517
           ],
           [
-            -1.671532325393279,
-            48.08959195797357
+            -1.698778082651468,
+            48.13478464506579
+          ],
+          [
+            -1.698969416881268,
+            48.1346941053207
+          ],
+          [
+            -1.699108494993924,
+            48.13453188119883
+          ],
+          [
+            -1.699211405604215,
+            48.13444176864689
+          ],
+          [
+            -1.699329314185891,
+            48.13439113438345
+          ],
+          [
+            -1.699979876969511,
+            48.134307284343386
+          ],
+          [
+            -1.700276624856707,
+            48.13427226960708
+          ],
+          [
+            -1.700748236111062,
+            48.13421662020757
+          ],
+          [
+            -1.700877835711348,
+            48.134201327294235
+          ],
+          [
+            -1.701489786278674,
+            48.134129114279276
+          ],
+          [
+            -1.702147422839544,
+            48.134049557225005
+          ],
+          [
+            -1.702467666460377,
+            48.13401081456299
+          ],
+          [
+            -1.70252591221606,
+            48.13400376796655
+          ],
+          [
+            -1.70260864546289,
+            48.133973658595856
+          ],
+          [
+            -1.703206741362794,
+            48.13345324596689
           ]
         ]
       },
@@ -19605,72 +21071,88 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Rue Jean Le Ny, du Boulevard Gaëtan Hervé jusqu'à la Rue Maurice Bernard",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation à double sens",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur la rue  de chatillon et permettre l'accès  des riverains",
-        "date_heure": "2026-12-16T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.681692991021236,
-            48.107034755581275
-          ],
-          [
-            -1.682075408240911,
-            48.10731062531841
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "du 11 au 15 Rue du Pré Perché",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de grutage",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.688733760124565,
-            48.098617413501266
-          ],
-          [
-            -1.688844954103512,
-            48.09845216802743
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "face au 26 Rue François Elleviou",
+        "route": "sur la piste cyclable Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à l'Avenue André Malraux",
         "commune": "35238 - Rennes",
         "type_coupure": "Circulation interdite",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
+        "description": "",
+        "date_heure": "2024-12-31T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.668175781448987,
+            48.11887266295172
+          ],
+          [
+            -1.667550450035535,
+            48.11919314447588
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "du 64 au 72 Rue Jean Guéhenno",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
         "description": "de grutage",
         "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.686825474850949,
+            48.154853329070164
+          ],
+          [
+            -1.686653686846614,
+            48.154167625827604
+          ],
+          [
+            -1.68675599026873,
+            48.15390440096665
+          ],
+          [
+            -1.686856323249473,
+            48.15380457566267
+          ],
+          [
+            -1.687243069543339,
+            48.1538000869925
+          ],
+          [
+            -1.687352589328374,
+            48.153801257748626
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rond-point Robert Schuman, de la Rue du Général de Gaulle jusqu'au Boulevard Robert Schuman, Rue du Général de Gaulle",
+        "commune": "35278 - Saint-Grégoire",
+        "type_coupure": "Circulation interdite",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "élagage d'arbres",
+        "date_heure": "2026-12-22T00:00:00+00:00"
       }
     },
     {
@@ -19708,12 +21190,16 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.630486552068731,
-            48.11402101486966
+            -1.897649886937024,
+            48.22459992727232
           ],
           [
-            -1.630229977297902,
-            48.11402008343407
+            -1.897851353137758,
+            48.22518661203762
+          ],
+          [
+            -1.898002437005944,
+            48.225652553598856
           ]
         ]
       },
@@ -19721,43 +21207,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Rue de Rennes,Allée Lancelot du Lac, de la Rue de Rennes jusqu'au 25",
-        "commune": "35051 - Cesson-Sévigné",
+        "route": "au lieudit la Haie Berthelot",
+        "commune": "35245 - Romillé",
         "type_coupure": "Circulation interdite",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de renouvellement du réseau de gaz",
-        "date_heure": "2026-09-24T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.630370661011959,
-            48.11399470828914
-          ],
-          [
-            -1.630420153005798,
-            48.11384348050556
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue de Rennes,Allée Lancelot du Lac, de la Rue de Rennes jusqu'au 25",
-        "commune": "35051 - Cesson-Sévigné",
-        "type_coupure": "Circulation interdite",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de renouvellement du réseau de gaz",
-        "date_heure": "2026-09-24T00:00:00+00:00"
+        "description": "de réfection de chaussée",
+        "date_heure": "2026-12-07T00:00:00+00:00"
       }
     },
     {
@@ -20627,6 +22084,122 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.698727882708287,
+            48.086100531544815
+          ],
+          [
+            -1.69859786855992,
+            48.08596505123746
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "du 34bis au 36 Rue Frédéric Le Guyader",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages d'eau potable",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.638475368647794,
+            48.1787282807196
+          ],
+          [
+            -1.637339323074904,
+            48.178665637363
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Allée du Chêne Flaux, du Rond-point jusqu'au 3,du 6 au 17 Allée du Domaine,du 8 au 12 Avenue de Moretonhampstead",
+        "commune": "35024 - Betton",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de réhabilitation du réseau d'assainissement (chemisage)",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.648284900861892,
+            48.179325013754486
+          ],
+          [
+            -1.648988126354896,
+            48.179443040205875
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Allée du Chêne Flaux, du Rond-point jusqu'au 3,du 6 au 17 Allée du Domaine,du 8 au 12 Avenue de Moretonhampstead",
+        "commune": "35024 - Betton",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de réhabilitation du réseau d'assainissement (chemisage)",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.646866382251912,
+            48.17958500703857
+          ],
+          [
+            -1.646836782839757,
+            48.17953692606186
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-2",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Allée du Chêne Flaux, du Rond-point jusqu'au 3,du 6 au 17 Allée du Domaine,du 8 au 12 Avenue de Moretonhampstead",
+        "commune": "35024 - Betton",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de réhabilitation du réseau d'assainissement (chemisage)",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.586268868467207,
             48.161305856599434
           ],
@@ -20656,40 +22229,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.723077297434702,
-            48.05022222232098
+            -1.650995377796523,
+            48.11532837351708
           ],
           [
-            -1.723455080011104,
-            48.05037669322057
-          ],
-          [
-            -1.723826308273689,
-            48.05048174309924
-          ],
-          [
-            -1.724318128768015,
-            48.05060660280044
-          ],
-          [
-            -1.725073710012036,
-            48.050798418486764
-          ],
-          [
-            -1.725429467313056,
-            48.05085506646113
-          ],
-          [
-            -1.725708051347652,
-            48.05088976580316
-          ],
-          [
-            -1.726438810769057,
-            48.05097509966605
-          ],
-          [
-            -1.726817531393666,
-            48.05099726048455
+            -1.650489154215772,
+            48.11542742134849
           ]
         ]
       },
@@ -20697,14 +22242,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Route de Lormandière",
-        "commune": "35066 - Chartres-de-Bretagne",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "route": "du 10 au 16 Rue Jeanne Jugan Les deux côtés",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-21T00:00:00+00:00"
+        "description": "de grutage",
+        "date_heure": "2026-12-22T00:00:00+00:00"
       }
     },
     {
@@ -20713,44 +22258,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.718720320964614,
-            48.04884606602353
+            -1.651002911834133,
+            48.11534563985968
           ],
           [
-            -1.719042803625319,
-            48.04899559942408
-          ],
-          [
-            -1.719359274746801,
-            48.04910822154594
-          ],
-          [
-            -1.719691898483474,
-            48.04919540734156
-          ],
-          [
-            -1.720415626513536,
-            48.04937784245807
-          ],
-          [
-            -1.72107702173812,
-            48.049596600575974
-          ],
-          [
-            -1.722109743344602,
-            48.04986378630028
-          ],
-          [
-            -1.722574402765418,
-            48.050009233123326
-          ],
-          [
-            -1.722766177422329,
-            48.05008830272797
-          ],
-          [
-            -1.723077297434702,
-            48.05022222232098
+            -1.650496688098531,
+            48.115444687723866
           ]
         ]
       },
@@ -20758,243 +22271,14 @@
         "id": "rm-undefined-1",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Route de Lormandière",
-        "commune": "35066 - Chartres-de-Bretagne",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.717160698429487,
-            48.04804506182763
-          ],
-          [
-            -1.717408437347351,
-            48.048129474241705
-          ],
-          [
-            -1.717828530605485,
-            48.04836524034394
-          ],
-          [
-            -1.718720320964614,
-            48.04884606602353
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-2",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Route de Lormandière",
-        "commune": "35066 - Chartres-de-Bretagne",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.726817531393666,
-            48.05099726048455
-          ],
-          [
-            -1.727060367511214,
-            48.0508150422828
-          ],
-          [
-            -1.727205378776808,
-            48.05066348378321
-          ],
-          [
-            -1.727275178369917,
-            48.050529224513554
-          ],
-          [
-            -1.727334402400786,
-            48.05030840179864
-          ],
-          [
-            -1.727368636355326,
-            48.05024002218097
-          ],
-          [
-            -1.727445074359476,
-            48.050134268591414
-          ],
-          [
-            -1.727600959815593,
-            48.04998581222669
-          ],
-          [
-            -1.728152713998477,
-            48.0494901938614
-          ],
-          [
-            -1.728669657506145,
-            48.04899104958896
-          ],
-          [
-            -1.728711653042571,
-            48.04889636328876
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-3",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Route de Lormandière",
-        "commune": "35066 - Chartres-de-Bretagne",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.713432129508342,
-            48.04718286179976
-          ],
-          [
-            -1.713578497402481,
-            48.047291952095385
-          ],
-          [
-            -1.713900778541356,
-            48.0473993333913
-          ],
-          [
-            -1.714267007388575,
-            48.04752926224866
-          ],
-          [
-            -1.714344739324154,
-            48.04756090905295
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-4",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Route de Lormandière",
-        "commune": "35066 - Chartres-de-Bretagne",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.714344739324154,
-            48.04756090905295
-          ],
-          [
-            -1.714437985506201,
-            48.04759252984801
-          ],
-          [
-            -1.714615701557097,
-            48.047639629468925
-          ],
-          [
-            -1.714954249594806,
-            48.04770885026016
-          ],
-          [
-            -1.715291890865796,
-            48.04777810822465
-          ],
-          [
-            -1.715737422869174,
-            48.047859436863575
-          ],
-          [
-            -1.716626655322792,
-            48.04800199383027
-          ],
-          [
-            -1.717160698429487,
-            48.04804506182763
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-5",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Route de Lormandière",
-        "commune": "35066 - Chartres-de-Bretagne",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.656553201796128,
-            48.1294153129489
-          ],
-          [
-            -1.656699122979424,
-            48.129184450834785
-          ],
-          [
-            -1.657443138015743,
-            48.12798012617286
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Guy Ropartz, de la Rue Marcel Brossier jusqu'à l'Avenue de Rochester",
+        "route": "du 10 au 16 Rue Jeanne Jugan Les deux côtés",
         "commune": "35238 - Rennes",
         "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de réaménagement de voirie",
-        "date_heure": "2026-12-14T00:00:00+00:00"
+        "description": "de grutage",
+        "date_heure": "2026-12-22T00:00:00+00:00"
       }
     },
     {
@@ -21715,6 +22999,39 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.656553201796128,
+            48.1294153129489
+          ],
+          [
+            -1.656699122979424,
+            48.129184450834785
+          ],
+          [
+            -1.657443138015743,
+            48.12798012617286
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Guy Ropartz, de la Rue Marcel Brossier jusqu'à l'Avenue de Rochester",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de réaménagement de voirie",
+        "date_heure": "2026-12-14T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.698195796908773,
             48.10512679147498
           ],
@@ -21773,1530 +23090,6 @@
         "statut": "Actif",
         "description": "sur réseaux ou ouvrages électriques",
         "date_heure": "2026-12-15T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.676011699132303,
-            48.108464970479446
-          ],
-          [
-            -1.675356145707172,
-            48.108283256535614
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "du 2 au 8 Rue Saint-Thomas",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de grutage",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.654391313087479,
-            48.09594910886062
-          ],
-          [
-            -1.654363260841381,
-            48.09541906931831
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Blaise Pascal au droit et à l'avancement des travaux",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.654363260841381,
-            48.09541906931831
-          ],
-          [
-            -1.654263786447777,
-            48.09412574948677
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Blaise Pascal au droit et à l'avancement des travaux",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.771775671220268,
-            48.15083061243249
-          ],
-          [
-            -1.771854719856875,
-            48.15079911340758
-          ],
-          [
-            -1.7718818528737,
-            48.15073626496523
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.775064931187004,
-            48.15122626536069
-          ],
-          [
-            -1.775021215449414,
-            48.151399728903314
-          ],
-          [
-            -1.77500614455284,
-            48.151486561548865
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.770902454945822,
-            48.150452481222416
-          ],
-          [
-            -1.770970394889988,
-            48.15048190137178
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-2",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.776282425588732,
-            48.15143281915665
-          ],
-          [
-            -1.776505921075403,
-            48.15139141809134
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-3",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.774624140688664,
-            48.151489573088895
-          ],
-          [
-            -1.77500614455284,
-            48.151486561548865
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-4",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.778585110105904,
-            48.15125369518476
-          ],
-          [
-            -1.778515083801315,
-            48.15134104815616
-          ],
-          [
-            -1.778485271652288,
-            48.15144080594822
-          ],
-          [
-            -1.778250829024947,
-            48.1517641966202
-          ],
-          [
-            -1.778279234059818,
-            48.1518112712566
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-5",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.774975696922185,
-            48.15122626835886
-          ],
-          [
-            -1.775064931187004,
-            48.15122626536069
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-6",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.779055542558367,
-            48.15080815185005
-          ],
-          [
-            -1.77911410653336,
-            48.15077519154407
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-7",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.770970394889988,
-            48.15048190137178
-          ],
-          [
-            -1.770970716135778,
-            48.15048204034341
-          ],
-          [
-            -1.771775671220268,
-            48.15083061243249
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-8",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.771775671220268,
-            48.15083061243249
-          ],
-          [
-            -1.772288382986587,
-            48.15103816961187
-          ],
-          [
-            -1.772593592433711,
-            48.15116172361799
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-9",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.773196005361704,
-            48.15176108904392
-          ],
-          [
-            -1.773543649221583,
-            48.15182441845244
-          ],
-          [
-            -1.773711097424141,
-            48.15182022923426
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-10",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.77193766906374,
-            48.15057864144741
-          ],
-          [
-            -1.771845871044483,
-            48.15058383799923
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-11",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.77500614455284,
-            48.151486561548865
-          ],
-          [
-            -1.775418447888464,
-            48.151478782351845
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-12",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.778029460826723,
-            48.15112199534935
-          ],
-          [
-            -1.778008365457813,
-            48.15104122363769
-          ],
-          [
-            -1.778120747868259,
-            48.15075284327576
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-13",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.772510896509182,
-            48.151318294235075
-          ],
-          [
-            -1.7726295204167,
-            48.15149096615099
-          ],
-          [
-            -1.772794878550473,
-            48.15163328582875
-          ],
-          [
-            -1.773000606021801,
-            48.15171473251423
-          ],
-          [
-            -1.773196005361704,
-            48.15176108904392
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-14",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.778120747868259,
-            48.15075284327576
-          ],
-          [
-            -1.77821853610567,
-            48.1507000191759
-          ],
-          [
-            -1.778316095574974,
-            48.15068045201336
-          ],
-          [
-            -1.778389305134898,
-            48.15068406129314
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-15",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.773574390749027,
-            48.15140300582081
-          ],
-          [
-            -1.773989409294482,
-            48.151455804269595
-          ],
-          [
-            -1.774484291084388,
-            48.15149044835653
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-16",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.773076639717153,
-            48.151294249368966
-          ],
-          [
-            -1.773345367555673,
-            48.15134923351079
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-17",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.772593592433711,
-            48.15116172361799
-          ],
-          [
-            -1.773076639717153,
-            48.151294249368966
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-18",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.777611155933971,
-            48.1512191585209
-          ],
-          [
-            -1.7775631658472,
-            48.15106566865966
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-19",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.772575568075798,
-            48.151002445875996
-          ],
-          [
-            -1.772617634644605,
-            48.15099408763847
-          ],
-          [
-            -1.773104651932861,
-            48.15105765317723
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-20",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.773104651932861,
-            48.15105765317723
-          ],
-          [
-            -1.773076639717153,
-            48.151294249368966
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-21",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.777611155933971,
-            48.1512191585209
-          ],
-          [
-            -1.778029460826723,
-            48.15112199534935
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-22",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.775632617860677,
-            48.15147561509373
-          ],
-          [
-            -1.776282425588732,
-            48.15143281915665
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-23",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.778766220796736,
-            48.15123008830675
-          ],
-          [
-            -1.778585110105904,
-            48.15125369518476
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-24",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.775632617860677,
-            48.15147561509373
-          ],
-          [
-            -1.7756278131899,
-            48.15155828836748
-          ],
-          [
-            -1.775642853235224,
-            48.15165588628935
-          ],
-          [
-            -1.775990511413875,
-            48.151753711461545
-          ],
-          [
-            -1.776061177190572,
-            48.15180490157433
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-25",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.776976698487885,
-            48.15134302652352
-          ],
-          [
-            -1.777017337695957,
-            48.15142042775442
-          ],
-          [
-            -1.777206659346658,
-            48.151458672750934
-          ],
-          [
-            -1.77757542180192,
-            48.15152554873743
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-26",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.772510896509182,
-            48.151318294235075
-          ],
-          [
-            -1.772389226305262,
-            48.15138016976085
-          ],
-          [
-            -1.772303931356107,
-            48.15141449011327
-          ],
-          [
-            -1.772215359181376,
-            48.151413428096554
-          ],
-          [
-            -1.772123525790422,
-            48.15141232644382
-          ],
-          [
-            -1.771866417694103,
-            48.15138804767724
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-27",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.775418447888464,
-            48.151478782351845
-          ],
-          [
-            -1.775632617860677,
-            48.15147561509373
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-28",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.778029460826723,
-            48.15112199534935
-          ],
-          [
-            -1.778398676922707,
-            48.15103130185731
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-29",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.778398676922707,
-            48.15103130185731
-          ],
-          [
-            -1.778928610479158,
-            48.15086235201774
-          ],
-          [
-            -1.779055542558367,
-            48.15080815185005
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-30",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.773345367555673,
-            48.15134923351079
-          ],
-          [
-            -1.773574390749027,
-            48.15140300582081
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-31",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.778398676922707,
-            48.15103130185731
-          ],
-          [
-            -1.778585110105904,
-            48.15125369518476
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-32",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.7718818528737,
-            48.15073626496523
-          ],
-          [
-            -1.77193766906374,
-            48.15057864144741
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-33",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.772593592433711,
-            48.15116172361799
-          ],
-          [
-            -1.772510896509182,
-            48.151318294235075
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-34",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.7718818528737,
-            48.15073626496523
-          ],
-          [
-            -1.772109788694211,
-            48.15074224297355
-          ],
-          [
-            -1.772155107946254,
-            48.15076902041029
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-35",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.776976698487885,
-            48.15134302652352
-          ],
-          [
-            -1.777611155933971,
-            48.1512191585209
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-36",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.776693265443605,
-            48.15137327528726
-          ],
-          [
-            -1.776976698487885,
-            48.15134302652352
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-37",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "15 Boulevard de la Duchesse Anne",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.6814258716753,
-            48.12117914832609
-          ],
-          [
-            -1.681264044384826,
-            48.12130609262607
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "10 Canal Saint-Martin sur le parking",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "D'installation d'une Base vie et zone d'une zone de  stockage pour les entreprises intervenantes sur le chantier d'aménagement de voirie rue de l'Hotel Dieu et la rue de Saint Malo",
-        "date_heure": "2026-09-28T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.656553201796128,
-            48.1294153129489
-          ],
-          [
-            -1.656699122979424,
-            48.129184450834785
-          ],
-          [
-            -1.657443138015743,
-            48.12798012617286
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Guy Ropartz, de la Rue Marcel Brossier jusqu'à l'Avenue de Rochester",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation interdite",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de réaménagement de voirie",
-        "date_heure": "2026-12-14T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.898077460341076,
-            48.22414614431721
-          ],
-          [
-            -1.899802286222126,
-            48.22468892656214
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "aux lieudits le Placis Riffault - La Close - Rue de Galerne",
-        "commune": "35245 - Romillé",
-        "type_coupure": "Circulation alternée",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de réfection de chaussée",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.898077460341076,
-            48.22414614431721
-          ],
-          [
-            -1.898145008010018,
-            48.22394682580337
-          ],
-          [
-            -1.898242942511376,
-            48.223497271830084
-          ],
-          [
-            -1.898295615679943,
-            48.223376261849985
-          ],
-          [
-            -1.898409365263117,
-            48.22325637909778
-          ],
-          [
-            -1.898534515853484,
-            48.223092697431305
-          ],
-          [
-            -1.898636769875003,
-            48.22302566537214
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "aux lieudits le Placis Riffault - La Close - Rue de Galerne",
-        "commune": "35245 - Romillé",
-        "type_coupure": "Circulation alternée",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de réfection de chaussée",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.697146213478048,
-            48.106345561007736
-          ],
-          [
-            -1.697093545859511,
-            48.10623369901302
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "19 Rue Malaguti",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation interdite",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.690340773997716,
-            48.09709668701298
-          ],
-          [
-            -1.690435352456777,
-            48.097065450901866
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "7 Boulevard Jean Mermoz sens Ouest Est",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation interdite",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de coulage de béton",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.688733760124565,
-            48.098617413501266
-          ],
-          [
-            -1.688844954103512,
-            48.09845216802743
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "face au 26 Rue François Elleviou",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de grutage",
-        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -24565,35 +24358,6 @@
         "statut": "Actif",
         "description": "sur voirie",
         "date_heure": "2026-07-29T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.67939562573274,
-            48.1194971090169
-          ],
-          [
-            -1.679497370099748,
-            48.11952907232019
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "13 Rue Saint-Martin sur une vingtaine de mètres",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "pour la mise en place de conteneurs de tri sélectif",
-        "date_heure": "2026-02-13T00:00:00+00:00"
       }
     },
     {
@@ -26160,6 +25924,159 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.67939562573274,
+            48.1194971090169
+          ],
+          [
+            -1.679497370099748,
+            48.11952907232019
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "13 Rue Saint-Martin sur une vingtaine de mètres",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "pour la mise en place de conteneurs de tri sélectif",
+        "date_heure": "2026-02-13T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.6814258716753,
+            48.12117914832609
+          ],
+          [
+            -1.681264044384826,
+            48.12130609262607
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "10 Canal Saint-Martin sur le parking",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "D'installation d'une Base vie et zone d'une zone de  stockage pour les entreprises intervenantes sur le chantier d'aménagement de voirie rue de l'Hotel Dieu et la rue de Saint Malo",
+        "date_heure": "2026-09-28T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.660654476777492,
+            48.119160338716874
+          ],
+          [
+            -1.66035570251013,
+            48.118784843208594
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Boulevard de Metz, du 84 jusqu'à la Rue Zacharie Roussin dans les deux sens",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation interdite",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de grutage",
+        "date_heure": "2026-12-22T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.656553201796128,
+            48.1294153129489
+          ],
+          [
+            -1.656699122979424,
+            48.129184450834785
+          ],
+          [
+            -1.657443138015743,
+            48.12798012617286
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Guy Ropartz, de la Rue Marcel Brossier jusqu'à l'Avenue de Rochester",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation interdite",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de réaménagement de voirie",
+        "date_heure": "2026-12-14T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.654286501478648,
+            48.09401360565996
+          ],
+          [
+            -1.654286770748107,
+            48.09401227627902
+          ],
+          [
+            -1.654286250702708,
+            48.09396057675006
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "face au 2 Square Docteur Fernand Jacq",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation alternée",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages d'eau potable",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.72698748917624,
             48.107038779344805
           ],
@@ -26491,39 +26408,6 @@
         "statut": "Actif",
         "description": "",
         "date_heure": "2026-07-31T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.678570318293718,
-            48.101640895713125
-          ],
-          [
-            -1.678591666454645,
-            48.10176797982388
-          ],
-          [
-            -1.676485212781493,
-            48.10204192253365
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Louis Blériot",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Mise en impasse",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2024-12-04T00:00:00+00:00"
       }
     },
     {
@@ -27362,138 +27246,6 @@
     {
       "type": "Feature",
       "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.662330118940163,
-            48.12128383256711
-          ],
-          [
-            -1.662307870810519,
-            48.121359252315195
-          ],
-          [
-            -1.662226794386931,
-            48.12141362932036
-          ],
-          [
-            -1.66213658100309,
-            48.1214547706291
-          ],
-          [
-            -1.662078580393652,
-            48.12149199294933
-          ],
-          [
-            -1.661956389220504,
-            48.12153965656866
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Boulevard Albert Burloud, du Boulevard de Metz jusqu'au 2",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation interdite",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2026-09-28T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.661956389220504,
-            48.12153965656866
-          ],
-          [
-            -1.661940059079921,
-            48.12154386934263
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Boulevard Albert Burloud, du Boulevard de Metz jusqu'au 2",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation interdite",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2026-09-28T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.662137517535824,
-            48.12103866003076
-          ],
-          [
-            -1.661545547101034,
-            48.120285092802895
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Boulevard de Metz, du 116 jusqu'au Boulevard Albert Burloud",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2026-09-28T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.662137517535824,
-            48.12103866003076
-          ],
-          [
-            -1.662330118940163,
-            48.12128383256711
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Boulevard de Metz, du 116 jusqu'au Boulevard Albert Burloud",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2026-09-28T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
         "type": "Point",
         "coordinates": [
           -1.6541393120761618,
@@ -27665,6 +27417,39 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.654455168294699,
+            48.02394965499744
+          ],
+          [
+            -1.654598046160194,
+            48.024033334907145
+          ],
+          [
+            -1.654687330689737,
+            48.024043484683546
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "du 14 au 16 Rue des Leuzières",
+        "commune": "35266 - Saint-Erblon",
+        "type_coupure": "Circulation interdite",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.629496584460289,
             48.14522279857517
           ],
@@ -27721,7 +27506,7 @@
         "gestionnaire": "Rennes Métropole",
         "route": "du 14 au 16 Rue des Leuzières",
         "commune": "35266 - Saint-Erblon",
-        "type_coupure": "Circulation interdite",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
@@ -28054,6 +27839,84 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.898077460341076,
+            48.22414614431721
+          ],
+          [
+            -1.899802286222126,
+            48.22468892656214
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "aux lieudits le Placis Riffault - La Close - Rue de Galerne",
+        "commune": "35245 - Romillé",
+        "type_coupure": "Circulation alternée",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de réfection de chaussée",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.898077460341076,
+            48.22414614431721
+          ],
+          [
+            -1.898145008010018,
+            48.22394682580337
+          ],
+          [
+            -1.898242942511376,
+            48.223497271830084
+          ],
+          [
+            -1.898295615679943,
+            48.223376261849985
+          ],
+          [
+            -1.898409365263117,
+            48.22325637909778
+          ],
+          [
+            -1.898534515853484,
+            48.223092697431305
+          ],
+          [
+            -1.898636769875003,
+            48.22302566537214
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "aux lieudits le Placis Riffault - La Close - Rue de Galerne",
+        "commune": "35245 - Romillé",
+        "type_coupure": "Circulation alternée",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de réfection de chaussée",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.7165706089144,
             48.043738540426716
           ],
@@ -28374,12 +28237,16 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.698727882708287,
-            48.086100531544815
+            -1.678570318293718,
+            48.101640895713125
           ],
           [
-            -1.69859786855992,
-            48.08596505123746
+            -1.678591666454645,
+            48.10176797982388
+          ],
+          [
+            -1.676485212781493,
+            48.10204192253365
           ]
         ]
       },
@@ -28387,14 +28254,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "du 34bis au 36 Rue Frédéric Le Guyader",
+        "route": "Rue Louis Blériot",
         "commune": "35238 - Rennes",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "type_coupure": "Mise en impasse",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'eau potable",
-        "date_heure": "2026-12-21T00:00:00+00:00"
+        "description": "de construction de bâtiment",
+        "date_heure": "2024-12-04T00:00:00+00:00"
       }
     },
     {
@@ -28403,12 +28270,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.662976065501338,
-            48.03385598817428
+            -1.697146213478048,
+            48.106345561007736
           ],
           [
-            -1.662884192853289,
-            48.03377152440214
+            -1.697093545859511,
+            48.10623369901302
           ]
         ]
       },
@@ -28416,43 +28283,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "24 Rue de Saint-Erblon",
-        "commune": "35206 - Noyal-Châtillon-sur-Seiche",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.686348812420398,
-            48.110070554004196
-          ],
-          [
-            -1.689063500684928,
-            48.10950933353236
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Mail François Mitterrand, du Quai d'Ille et Rance jusqu'à la Rue de la Paillette et seulement la voie de circulation générale.",
+        "route": "19 Rue Malaguti",
         "commune": "35238 - Rennes",
         "type_coupure": "Circulation interdite",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de réaménagement de voirie",
-        "date_heure": "2026-10-09T00:00:00+00:00"
+        "description": "de construction de bâtiment",
+        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -28461,12 +28299,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.758440361395188,
-            48.14876575571014
+            -1.650995377796523,
+            48.11532837351708
           ],
           [
-            -1.758477518976637,
-            48.148924843041314
+            -1.650489154215772,
+            48.11542742134849
           ]
         ]
       },
@@ -28474,14 +28312,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "2 Rue de la Planche Fagline",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
+        "route": "du 10 au 16 Rue Jeanne Jugan Les deux côtés",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation interdite",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
+        "description": "de grutage",
+        "date_heure": "2026-12-22T00:00:00+00:00"
       }
     },
     {
@@ -28490,28 +28328,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.758477518976637,
-            48.148924843041314
+            -1.651002911834133,
+            48.11534563985968
           ],
           [
-            -1.758509737570911,
-            48.14901490840459
-          ],
-          [
-            -1.758546657084665,
-            48.14908192989647
-          ],
-          [
-            -1.758645628232927,
-            48.149208970905946
-          ],
-          [
-            -1.758749989737416,
-            48.149474689555824
-          ],
-          [
-            -1.758901566747506,
-            48.14986062271872
+            -1.650496688098531,
+            48.115444687723866
           ]
         ]
       },
@@ -28519,14 +28341,14 @@
         "id": "rm-undefined-1",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "2 Rue de la Planche Fagline",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
+        "route": "du 10 au 16 Rue Jeanne Jugan Les deux côtés",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation interdite",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
+        "description": "de grutage",
+        "date_heure": "2026-12-22T00:00:00+00:00"
       }
     },
     {
@@ -28535,12 +28357,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.654265908012471,
-            48.15051754956415
+            -1.698195796908773,
+            48.10512679147498
           ],
           [
-            -1.654502489237989,
-            48.15094724249168
+            -1.698222895892205,
+            48.10444826414165
+          ],
+          [
+            -1.6982007714489,
+            48.104415107072334
+          ],
+          [
+            -1.69738976110852,
+            48.103605277669814
           ]
         ]
       },
@@ -28548,14 +28378,72 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Rue des Sources",
-        "commune": "35278 - Saint-Grégoire",
+        "route": "Rue Alexandre Duval, du Boulevard Voltaire jusqu'à la Rue Clémence Royer",
+        "commune": "35238 - Rennes",
         "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "aménagement d'une plateforme pour base vie chantier suppression PN4",
-        "date_heure": "2025-09-22T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-15T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.69738976110852,
+            48.103605277669814
+          ],
+          [
+            -1.697085397064908,
+            48.103594375350866
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Alexandre Duval, du Boulevard Voltaire jusqu'à la Rue Clémence Royer",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-15T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.697146213478048,
+            48.106345561007736
+          ],
+          [
+            -1.697093545859511,
+            48.10623369901302
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "19 Rue Malaguti",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de construction de bâtiment",
+        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -28634,20 +28522,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.698195796908773,
-            48.10512679147498
+            -1.586268868467207,
+            48.161305856599434
           ],
           [
-            -1.698222895892205,
-            48.10444826414165
-          ],
-          [
-            -1.6982007714489,
-            48.104415107072334
-          ],
-          [
-            -1.69738976110852,
-            48.103605277669814
+            -1.586025982365346,
+            48.161177568704666
           ]
         ]
       },
@@ -28655,14 +28535,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Rue Alexandre Duval, du Boulevard Voltaire jusqu'à la Rue Clémence Royer",
-        "commune": "35238 - Rennes",
+        "route": "1 Allée de Bourgogne",
+        "commune": "35334 - Thorigné-Fouillard",
         "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-15T00:00:00+00:00"
+        "description": "sur voirie",
+        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -28671,12 +28551,78 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.69738976110852,
-            48.103605277669814
+            -1.654265908012471,
+            48.15051754956415
           ],
           [
-            -1.697085397064908,
-            48.103594375350866
+            -1.654502489237989,
+            48.15094724249168
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue des Sources",
+        "commune": "35278 - Saint-Grégoire",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "aménagement d'une plateforme pour base vie chantier suppression PN4",
+        "date_heure": "2025-09-22T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.69291753747086,
+            48.13328959512795
+          ],
+          [
+            -1.693652420087328,
+            48.13234699592424
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Amiral Gaspard de Coligny, du Boulevard de la Robiquette jusqu'à l'Avenue Germaine Dulac",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de construction de bâtiment",
+        "date_heure": "2025-10-09T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.693652420087328,
+            48.13234699592424
+          ],
+          [
+            -1.693754551487008,
+            48.13225199940359
+          ],
+          [
+            -1.693886365636467,
+            48.13217994052599
+          ],
+          [
+            -1.694231181489816,
+            48.13208336614454
           ]
         ]
       },
@@ -28684,14 +28630,43 @@
         "id": "rm-undefined-1",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Rue Alexandre Duval, du Boulevard Voltaire jusqu'à la Rue Clémence Royer",
+        "route": "Rue Amiral Gaspard de Coligny, du Boulevard de la Robiquette jusqu'à l'Avenue Germaine Dulac",
         "commune": "35238 - Rennes",
         "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-15T00:00:00+00:00"
+        "description": "de construction de bâtiment",
+        "date_heure": "2025-10-09T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.694231181489816,
+            48.13208336614454
+          ],
+          [
+            -1.695139386218564,
+            48.131900048675426
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-2",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Amiral Gaspard de Coligny, du Boulevard de la Robiquette jusqu'à l'Avenue Germaine Dulac",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de construction de bâtiment",
+        "date_heure": "2025-10-09T00:00:00+00:00"
       }
     },
     {
@@ -29415,35 +29390,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.650635357778038,
-            48.08522297072603
-          ],
-          [
-            -1.65069516456981,
-            48.08467428272835
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "du 13 au 15 Avenue de Pologne",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de declassement",
-        "date_heure": "2026-01-19T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             -1.715957388130579,
             48.107452838455096
           ],
@@ -29502,12 +29448,28 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.64477459501859,
-            48.09048740094317
+            -1.825993908470783,
+            48.114340741580676
           ],
           [
-            -1.64478834334344,
-            48.09056375418757
+            -1.826160299302164,
+            48.11483889026913
+          ],
+          [
+            -1.826235468930489,
+            48.11506982586885
+          ],
+          [
+            -1.826324181569317,
+            48.115359014857816
+          ],
+          [
+            -1.82636644493284,
+            48.11548664504088
+          ],
+          [
+            -1.826425683853974,
+            48.11557426654336
           ]
         ]
       },
@@ -29515,14 +29477,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "171 Rue de Vern",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
+        "route": "au droit de \" le Vieux Four\"",
+        "commune": "35131 - l'Hermitage, 35196 - Mordelles",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "désaffectation de parcelle",
-        "date_heure": "2025-12-04T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-07T00:00:00+00:00"
       }
     },
     {
@@ -29531,49 +29493,28 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.69291753747086,
-            48.13328959512795
+            -1.824956196728689,
+            48.114581364320905
           ],
           [
-            -1.693652420087328,
-            48.13234699592424
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Amiral Gaspard de Coligny, du Boulevard de la Robiquette jusqu'à l'Avenue Germaine Dulac",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2025-10-09T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.693652420087328,
-            48.13234699592424
+            -1.825083822877666,
+            48.11459475856979
           ],
           [
-            -1.693754551487008,
-            48.13225199940359
+            -1.825202001465843,
+            48.11457620939619
           ],
           [
-            -1.693886365636467,
-            48.13217994052599
+            -1.825531826487218,
+            48.114453644681284
           ],
           [
-            -1.694231181489816,
-            48.13208336614454
+            -1.825804348310045,
+            48.11436931318933
+          ],
+          [
+            -1.825993908470783,
+            48.114340741580676
           ]
         ]
       },
@@ -29581,14 +29522,14 @@
         "id": "rm-undefined-1",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Rue Amiral Gaspard de Coligny, du Boulevard de la Robiquette jusqu'à l'Avenue Germaine Dulac",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
+        "route": "au droit de \" le Vieux Four\"",
+        "commune": "35131 - l'Hermitage, 35196 - Mordelles",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2025-10-09T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-07T00:00:00+00:00"
       }
     },
     {
@@ -29597,27 +29538,27 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.694231181489816,
-            48.13208336614454
+            -1.650635357778038,
+            48.08522297072603
           ],
           [
-            -1.695139386218564,
-            48.131900048675426
+            -1.65069516456981,
+            48.08467428272835
           ]
         ]
       },
       "properties": {
-        "id": "rm-undefined-2",
+        "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Rue Amiral Gaspard de Coligny, du Boulevard de la Robiquette jusqu'à l'Avenue Germaine Dulac",
+        "route": "du 13 au 15 Avenue de Pologne",
         "commune": "35238 - Rennes",
         "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2025-10-09T00:00:00+00:00"
+        "description": "de declassement",
+        "date_heure": "2026-01-19T00:00:00+00:00"
       }
     },
     {
@@ -30334,6 +30275,196 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.686348812420398,
+            48.110070554004196
+          ],
+          [
+            -1.689063500684928,
+            48.10950933353236
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Mail François Mitterrand, du Quai d'Ille et Rance jusqu'à la Rue de la Paillette et seulement la voie de circulation générale.",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation interdite",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de réaménagement de voirie",
+        "date_heure": "2026-10-09T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.758440361395188,
+            48.14876575571014
+          ],
+          [
+            -1.758477518976637,
+            48.148924843041314
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "2 Rue de la Planche Fagline",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages d'éclairage public",
+        "date_heure": "2026-11-03T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.758477518976637,
+            48.148924843041314
+          ],
+          [
+            -1.758509737570911,
+            48.14901490840459
+          ],
+          [
+            -1.758546657084665,
+            48.14908192989647
+          ],
+          [
+            -1.758645628232927,
+            48.149208970905946
+          ],
+          [
+            -1.758749989737416,
+            48.149474689555824
+          ],
+          [
+            -1.758901566747506,
+            48.14986062271872
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "2 Rue de la Planche Fagline",
+        "commune": "35210 - Pacé",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages d'éclairage public",
+        "date_heure": "2026-11-03T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.64477459501859,
+            48.09048740094317
+          ],
+          [
+            -1.64478834334344,
+            48.09056375418757
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "171 Rue de Vern",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "désaffectation de parcelle",
+        "date_heure": "2025-12-04T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.66799766100283,
+            48.119057009095044
+          ],
+          [
+            -1.668095373566704,
+            48.11900292095973
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "101 Rue Jean Guéhenno",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de grutage",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.665758255758963,
+            48.108944372143675
+          ],
+          [
+            -1.665743083343598,
+            48.1090787398954
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "du 12 au 14 Boulevard René Laënnec",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation alternée",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de grutage",
+        "date_heure": "2026-12-22T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.679281308015099,
             48.11726058054757
           ],
@@ -30504,6 +30635,80 @@
         "statut": "Actif",
         "description": "désaffectation de parcelle",
         "date_heure": "2025-12-04T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.662330118940163,
+            48.12128383256711
+          ],
+          [
+            -1.662307870810519,
+            48.121359252315195
+          ],
+          [
+            -1.662226794386931,
+            48.12141362932036
+          ],
+          [
+            -1.66213658100309,
+            48.1214547706291
+          ],
+          [
+            -1.662078580393652,
+            48.12149199294933
+          ],
+          [
+            -1.661956389220504,
+            48.12153965656866
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Boulevard Albert Burloud, du Boulevard de Metz jusqu'au 2",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation interdite",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de construction de bâtiment",
+        "date_heure": "2026-09-28T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.661956389220504,
+            48.12153965656866
+          ],
+          [
+            -1.661940059079921,
+            48.12154386934263
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Boulevard Albert Burloud, du Boulevard de Metz jusqu'au 2",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation interdite",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de construction de bâtiment",
+        "date_heure": "2026-09-28T00:00:00+00:00"
       }
     },
     {
@@ -31152,12 +31357,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.638475368647794,
-            48.1787282807196
+            -1.648453697779371,
+            48.019824404001724
           ],
           [
-            -1.637339323074904,
-            48.178665637363
+            -1.648241755167988,
+            48.01984445070126
           ]
         ]
       },
@@ -31165,604 +31370,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Allée du Chêne Flaux, du Rond-point jusqu'au 3,du 6 au 17 Allée du Domaine,du 8 au 12 Avenue de Moretonhampstead",
-        "commune": "35024 - Betton",
+        "route": "21 Rue de l'Ise",
+        "commune": "35266 - Saint-Erblon",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de réhabilitation du réseau d'assainissement (chemisage)",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.648284900861892,
-            48.179325013754486
-          ],
-          [
-            -1.648988126354896,
-            48.179443040205875
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Allée du Chêne Flaux, du Rond-point jusqu'au 3,du 6 au 17 Allée du Domaine,du 8 au 12 Avenue de Moretonhampstead",
-        "commune": "35024 - Betton",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de réhabilitation du réseau d'assainissement (chemisage)",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.646866382251912,
-            48.17958500703857
-          ],
-          [
-            -1.646836782839757,
-            48.17953692606186
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-2",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Allée du Chêne Flaux, du Rond-point jusqu'au 3,du 6 au 17 Allée du Domaine,du 8 au 12 Avenue de Moretonhampstead",
-        "commune": "35024 - Betton",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de réhabilitation du réseau d'assainissement (chemisage)",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.672181693913628,
-            48.08960124467152
-          ],
-          [
-            -1.67214203997325,
-            48.09064846350752
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue de Châtillon, du Boulevard Albert 1er jusqu'au Boulevard Gaëtan Hervé",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'eau potable",
-        "date_heure": "2026-11-30T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652684340229389,
-            48.12528482660331
-          ],
-          [
-            -1.652445980139581,
-            48.12522673960418
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Sophie Michel face à l'installation de chantier pour permettre à la double circulation des véhicules dans la rue",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "d'installation de chantier",
-        "date_heure": "2026-10-05T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.701016601260824,
-            48.01360239622821
-          ],
-          [
-            -1.700580754653916,
-            48.012871203294736
-          ],
-          [
-            -1.700222245062643,
-            48.012390278157625
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "39 Rue de Tellé",
-        "commune": "35363 - Pont-Péan",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-10-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.686348812420398,
-            48.110070554004196
-          ],
-          [
-            -1.689063500684928,
-            48.10950933353236
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Mail François Mitterrand, du Quai d'Ille et Rance jusqu'à la Rue de la Paillette et seulement la voie de circulation générale.",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de réaménagement de voirie",
-        "date_heure": "2026-10-09T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.770063458055839,
-            48.14633740096833
-          ],
-          [
-            -1.769547930514981,
-            48.14621210816565
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "11 Avenue Auguste Brizeux",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.77256481467231,
-            48.14692004509833
-          ],
-          [
-            -1.772381156448978,
-            48.14687424042477
-          ],
-          [
-            -1.772222486464717,
-            48.14684398954317
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "11 Avenue Auguste Brizeux",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.767210342277059,
-            48.14553231324246
-          ],
-          [
-            -1.766805932641522,
-            48.145458156680306
-          ],
-          [
-            -1.766675676757693,
-            48.14545262255596
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-2",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "11 Avenue Auguste Brizeux",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.76783941012926,
-            48.14580502120193
-          ],
-          [
-            -1.767226323263114,
-            48.14570505772765
-          ],
-          [
-            -1.767208204014628,
-            48.145645200151705
-          ],
-          [
-            -1.767210342277059,
-            48.14553231324246
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-3",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "11 Avenue Auguste Brizeux",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.772717963364722,
-            48.14738209641108
-          ],
-          [
-            -1.77268361335976,
-            48.14732877549147
-          ],
-          [
-            -1.772706608915081,
-            48.147167917771355
-          ],
-          [
-            -1.772682988727231,
-            48.14702343262535
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-4",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "11 Avenue Auguste Brizeux",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.771756005070068,
-            48.146755052079676
-          ],
-          [
-            -1.771575225189518,
-            48.146720584722026
-          ],
-          [
-            -1.771339429428489,
-            48.14668609208679
-          ],
-          [
-            -1.771137119849796,
-            48.146644497958
-          ],
-          [
-            -1.771001435646042,
-            48.14657242694217
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-5",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "11 Avenue Auguste Brizeux",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.769018843569891,
-            48.14603673600885
-          ],
-          [
-            -1.76855565540533,
-            48.14593030193942
-          ],
-          [
-            -1.76783941012926,
-            48.14580502120193
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-6",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "11 Avenue Auguste Brizeux",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.771001435646042,
-            48.14657242694217
-          ],
-          [
-            -1.770900389786374,
-            48.14648499040338
-          ],
-          [
-            -1.770823904691801,
-            48.14639149171393
-          ],
-          [
-            -1.770760675431832,
-            48.146346198726576
-          ],
-          [
-            -1.770699211539911,
-            48.14633190094038
-          ],
-          [
-            -1.770551447867189,
-            48.14630713871789
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-7",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "11 Avenue Auguste Brizeux",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.772222486464717,
-            48.14684398954317
-          ],
-          [
-            -1.771756005070068,
-            48.146755052079676
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-8",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "11 Avenue Auguste Brizeux",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.769547930514981,
-            48.14621210816565
-          ],
-          [
-            -1.769256863500193,
-            48.14609874240022
-          ],
-          [
-            -1.769018843569891,
-            48.14603673600885
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-9",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "11 Avenue Auguste Brizeux",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.77025573982267,
-            48.146330930281025
-          ],
-          [
-            -1.770136949394596,
-            48.14635141974249
-          ],
-          [
-            -1.770063458055839,
-            48.14633740096833
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-10",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "11 Avenue Auguste Brizeux",
-        "commune": "35210 - Pacé",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'éclairage public",
-        "date_heure": "2026-11-03T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.698727882708287,
-            48.086100531544815
-          ],
-          [
-            -1.69859786855992,
-            48.08596505123746
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "du 34bis au 36 Rue Frédéric Le Guyader",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'eau potable",
-        "date_heure": "2026-12-21T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages de fibre optique",
+        "date_heure": "2026-12-22T00:00:00+00:00"
       }
     },
     {
@@ -31825,6 +31440,138 @@
         "statut": "Actif",
         "description": "sur réseaux ou ouvrages de fibre optique",
         "date_heure": "2026-12-02T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.686825474850949,
+            48.154853329070164
+          ],
+          [
+            -1.686653686846614,
+            48.154167625827604
+          ],
+          [
+            -1.68675599026873,
+            48.15390440096665
+          ],
+          [
+            -1.686856323249473,
+            48.15380457566267
+          ],
+          [
+            -1.687243069543339,
+            48.1538000869925
+          ],
+          [
+            -1.687352589328374,
+            48.153801257748626
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rond-point Robert Schuman, de la Rue du Général de Gaulle jusqu'au Boulevard Robert Schuman, Rue du Général de Gaulle",
+        "commune": "35278 - Saint-Grégoire",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "élagage d'arbres",
+        "date_heure": "2026-12-22T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.672181693913628,
+            48.08960124467152
+          ],
+          [
+            -1.67214203997325,
+            48.09064846350752
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue de Châtillon, du Boulevard Albert 1er jusqu'au Boulevard Gaëtan Hervé",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages d'eau potable",
+        "date_heure": "2026-11-30T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.654391313087479,
+            48.09594910886062
+          ],
+          [
+            -1.654363260841381,
+            48.09541906931831
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Blaise Pascal au droit et à l'avancement des travaux",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.654363260841381,
+            48.09541906931831
+          ],
+          [
+            -1.654263786447777,
+            48.09412574948677
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Blaise Pascal au droit et à l'avancement des travaux",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-07T00:00:00+00:00"
       }
     },
     {
@@ -32161,96 +31908,6 @@
         "gestionnaire": "Rennes Métropole",
         "route": "au droit de \" le Vieux Four\"",
         "commune": "35131 - l'Hermitage, 35196 - Mordelles",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.824956196728689,
-            48.114581364320905
-          ],
-          [
-            -1.825083822877666,
-            48.11459475856979
-          ],
-          [
-            -1.825202001465843,
-            48.11457620939619
-          ],
-          [
-            -1.825531826487218,
-            48.114453644681284
-          ],
-          [
-            -1.825804348310045,
-            48.11436931318933
-          ],
-          [
-            -1.825993908470783,
-            48.114340741580676
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "au droit de \" le Vieux Four\"",
-        "commune": "35131 - l'Hermitage, 35196 - Mordelles",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.825993908470783,
-            48.114340741580676
-          ],
-          [
-            -1.826160299302164,
-            48.11483889026913
-          ],
-          [
-            -1.826235468930489,
-            48.11506982586885
-          ],
-          [
-            -1.826324181569317,
-            48.115359014857816
-          ],
-          [
-            -1.82636644493284,
-            48.11548664504088
-          ],
-          [
-            -1.826425683853974,
-            48.11557426654336
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "au droit de \" le Vieux Four\"",
-        "commune": "35131 - l'Hermitage, 35196 - Mordelles",
         "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
@@ -32306,9 +31963,9 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-21T01:51:41.664Z",
+    "generated": "2026-12-21T08:28:33.212Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 535,
+    "total_count": 524,
     "sources": {
       "grist_35": 89,
       "cd44": 16,
