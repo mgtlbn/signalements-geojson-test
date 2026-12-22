@@ -16547,75 +16547,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.1045155385702243,
-          47.482138328815786
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "D28 / Maumusson",
-        "commune": "Maumusson / Loireauxence",
-        "type_coupure": "Autres",
-        "cause": "Chantier",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Autres",
-        "date_heure": "19-12-2026 10:13:40"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.0667658810534877,
-          47.44290894968389
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "Autres / D22 / Loireauxence",
-        "commune": "Commune",
-        "type_coupure": "Tous les véhicules",
-        "cause": "Déviation",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Déviation",
-        "date_heure": "19-12-2026 10:13:40"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.1779473310418234,
-          47.296899601945
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "D213 / Montoir-de-Bretagne",
-        "commune": "Saint-Nazaire / Saint-Brevin",
-        "type_coupure": "Ouvrage d'art",
-        "cause": "Chantier",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Travaux sur ouvrage d'art",
-        "date_heure": "16-12-2026 15:43:36"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.5799364362634467,
           46.961995714578926
         ]
@@ -32009,12 +31940,12 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-21T18:08:05.970Z",
+    "generated": "2026-12-22T00:56:41.788Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 526,
+    "total_count": 523,
     "sources": {
       "grist_35": 89,
-      "cd44": 18,
+      "cd44": 15,
       "rennes_metropole": 100
     }
   }
