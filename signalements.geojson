@@ -16455,6 +16455,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -2.1785588952114647,
+          47.298352724383626
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "Pont de saint Nazaire",
+        "commune": "Saint-Nazaire / Saint-Brevin",
+        "type_coupure": "Entretien courant",
+        "cause": "Chantier",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Travaux d'entretien courant",
+        "date_heure": "22-12-2026 14:54:40"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6743617405076974,
+          47.19644470749437
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "Bacs de Loire",
+        "commune": "Liaison : Basse-Indre / Indret",
+        "type_coupure": "Ravitaillement",
+        "cause": "Bacs de Loire",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Arrêt cause Ravitaillement",
+        "date_heure": "22-12-2026 11:15:07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.16179216779848,
           47.26744331238089
         ]
@@ -16470,7 +16516,7 @@
         "priorite": "Moyenne",
         "statut": "Actif",
         "description": "Incident technique",
-        "date_heure": "22-12-2026 06:53:46"
+        "date_heure": "22-12-2026 08:46:33"
       }
     },
     {
@@ -17352,20 +17398,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.809508088680192,
-            48.11952060533902
+            -1.643810559228658,
+            48.10751599031785
           ],
           [
-            -1.809677194728801,
-            48.11939813603221
-          ],
-          [
-            -1.809965839860184,
-            48.11914461900285
-          ],
-          [
-            -1.810053539678749,
-            48.11905828279225
+            -1.645310659204492,
+            48.10732523985437
           ]
         ]
       },
@@ -17373,137 +17411,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "4 la Croix Labbé",
-        "commune": "35131 - l'Hermitage",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "route": "Avenue Chardonnet",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation alternée",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-14T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.80649323384354,
-            48.11871603343192
-          ],
-          [
-            -1.806699560596601,
-            48.11875901154277
-          ],
-          [
-            -1.807101357359183,
-            48.11888160598635
-          ],
-          [
-            -1.807570966773923,
-            48.11905363436116
-          ],
-          [
-            -1.807951207320974,
-            48.11919292288884
-          ],
-          [
-            -1.808169962097381,
-            48.11925758811745
-          ],
-          [
-            -1.80833635630102,
-            48.119292418530584
-          ],
-          [
-            -1.808648822820235,
-            48.119334112746515
-          ],
-          [
-            -1.809039815524332,
-            48.11938628386808
-          ],
-          [
-            -1.809305235615295,
-            48.11943609522634
-          ],
-          [
-            -1.809508088680192,
-            48.11952060533902
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "4 la Croix Labbé",
-        "commune": "35131 - l'Hermitage",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-14T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.806381084888686,
-            48.11869267231637
-          ],
-          [
-            -1.80649323384354,
-            48.11871603343192
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-2",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "4 la Croix Labbé",
-        "commune": "35131 - l'Hermitage",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-14T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.809508088680192,
-            48.11952060533902
-          ],
-          [
-            -1.809895443907315,
-            48.1197051253513
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-3",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "4 la Croix Labbé",
-        "commune": "35131 - l'Hermitage",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-14T00:00:00+00:00"
+        "description": "",
+        "date_heure": "2026-12-18T00:00:00+00:00"
       }
     },
     {
@@ -18120,12 +18035,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.672064373490042,
-            48.10555973738534
+            -1.809508088680192,
+            48.11952060533902
           ],
           [
-            -1.67219472776187,
-            48.10528749405626
+            -1.809677194728801,
+            48.11939813603221
+          ],
+          [
+            -1.809965839860184,
+            48.11914461900285
+          ],
+          [
+            -1.810053539678749,
+            48.11905828279225
           ]
         ]
       },
@@ -18133,14 +18056,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "53 Rue Jean-Marie Duhamel",
-        "commune": "35238 - Rennes",
+        "route": "4 la Croix Labbé",
+        "commune": "35131 - l'Hermitage",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "",
-        "date_heure": "2026-12-18T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-14T00:00:00+00:00"
       }
     },
     {
@@ -18149,101 +18072,48 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.723077297434702,
-            48.05022222232098
+            -1.80649323384354,
+            48.11871603343192
           ],
           [
-            -1.723455080011104,
-            48.05037669322057
+            -1.806699560596601,
+            48.11875901154277
           ],
           [
-            -1.723826308273689,
-            48.05048174309924
+            -1.807101357359183,
+            48.11888160598635
           ],
           [
-            -1.724318128768015,
-            48.05060660280044
+            -1.807570966773923,
+            48.11905363436116
           ],
           [
-            -1.725073710012036,
-            48.050798418486764
+            -1.807951207320974,
+            48.11919292288884
           ],
           [
-            -1.725429467313056,
-            48.05085506646113
+            -1.808169962097381,
+            48.11925758811745
           ],
           [
-            -1.725708051347652,
-            48.05088976580316
+            -1.80833635630102,
+            48.119292418530584
           ],
           [
-            -1.726438810769057,
-            48.05097509966605
+            -1.808648822820235,
+            48.119334112746515
           ],
           [
-            -1.726817531393666,
-            48.05099726048455
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Route de Lormandière",
-        "commune": "35066 - Chartres-de-Bretagne",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.718720320964614,
-            48.04884606602353
+            -1.809039815524332,
+            48.11938628386808
           ],
           [
-            -1.719042803625319,
-            48.04899559942408
+            -1.809305235615295,
+            48.11943609522634
           ],
           [
-            -1.719359274746801,
-            48.04910822154594
-          ],
-          [
-            -1.719691898483474,
-            48.04919540734156
-          ],
-          [
-            -1.720415626513536,
-            48.04937784245807
-          ],
-          [
-            -1.72107702173812,
-            48.049596600575974
-          ],
-          [
-            -1.722109743344602,
-            48.04986378630028
-          ],
-          [
-            -1.722574402765418,
-            48.050009233123326
-          ],
-          [
-            -1.722766177422329,
-            48.05008830272797
-          ],
-          [
-            -1.723077297434702,
-            48.05022222232098
+            -1.809508088680192,
+            48.11952060533902
           ]
         ]
       },
@@ -18251,14 +18121,14 @@
         "id": "rm-undefined-1",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Route de Lormandière",
-        "commune": "35066 - Chartres-de-Bretagne",
+        "route": "4 la Croix Labbé",
+        "commune": "35131 - l'Hermitage",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-21T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-14T00:00:00+00:00"
       }
     },
     {
@@ -18267,20 +18137,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.717160698429487,
-            48.04804506182763
+            -1.806381084888686,
+            48.11869267231637
           ],
           [
-            -1.717408437347351,
-            48.048129474241705
-          ],
-          [
-            -1.717828530605485,
-            48.04836524034394
-          ],
-          [
-            -1.718720320964614,
-            48.04884606602353
+            -1.80649323384354,
+            48.11871603343192
           ]
         ]
       },
@@ -18288,14 +18150,14 @@
         "id": "rm-undefined-2",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Route de Lormandière",
-        "commune": "35066 - Chartres-de-Bretagne",
+        "route": "4 la Croix Labbé",
+        "commune": "35131 - l'Hermitage",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-21T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-14T00:00:00+00:00"
       }
     },
     {
@@ -18304,48 +18166,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.726817531393666,
-            48.05099726048455
+            -1.809508088680192,
+            48.11952060533902
           ],
           [
-            -1.727060367511214,
-            48.0508150422828
-          ],
-          [
-            -1.727205378776808,
-            48.05066348378321
-          ],
-          [
-            -1.727275178369917,
-            48.050529224513554
-          ],
-          [
-            -1.727334402400786,
-            48.05030840179864
-          ],
-          [
-            -1.727368636355326,
-            48.05024002218097
-          ],
-          [
-            -1.727445074359476,
-            48.050134268591414
-          ],
-          [
-            -1.727600959815593,
-            48.04998581222669
-          ],
-          [
-            -1.728152713998477,
-            48.0494901938614
-          ],
-          [
-            -1.728669657506145,
-            48.04899104958896
-          ],
-          [
-            -1.728711653042571,
-            48.04889636328876
+            -1.809895443907315,
+            48.1197051253513
           ]
         ]
       },
@@ -18353,14 +18179,14 @@
         "id": "rm-undefined-3",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Route de Lormandière",
-        "commune": "35066 - Chartres-de-Bretagne",
+        "route": "4 la Croix Labbé",
+        "commune": "35131 - l'Hermitage",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-21T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-14T00:00:00+00:00"
       }
     },
     {
@@ -18369,106 +18195,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.713432129508342,
-            48.04718286179976
+            -1.586268868467207,
+            48.161305856599434
           ],
           [
-            -1.713578497402481,
-            48.047291952095385
-          ],
-          [
-            -1.713900778541356,
-            48.0473993333913
-          ],
-          [
-            -1.714267007388575,
-            48.04752926224866
-          ],
-          [
-            -1.714344739324154,
-            48.04756090905295
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-4",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Route de Lormandière",
-        "commune": "35066 - Chartres-de-Bretagne",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.714344739324154,
-            48.04756090905295
-          ],
-          [
-            -1.714437985506201,
-            48.04759252984801
-          ],
-          [
-            -1.714615701557097,
-            48.047639629468925
-          ],
-          [
-            -1.714954249594806,
-            48.04770885026016
-          ],
-          [
-            -1.715291890865796,
-            48.04777810822465
-          ],
-          [
-            -1.715737422869174,
-            48.047859436863575
-          ],
-          [
-            -1.716626655322792,
-            48.04800199383027
-          ],
-          [
-            -1.717160698429487,
-            48.04804506182763
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-5",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Route de Lormandière",
-        "commune": "35066 - Chartres-de-Bretagne",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-21T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.662976065501338,
-            48.03385598817428
-          ],
-          [
-            -1.662884192853289,
-            48.03377152440214
+            -1.586025982365346,
+            48.161177568704666
           ]
         ]
       },
@@ -18476,13 +18208,13 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "24 Rue de Saint-Erblon",
-        "commune": "35206 - Noyal-Châtillon-sur-Seiche",
+        "route": "1 Allée de Bourgogne",
+        "commune": "35334 - Thorigné-Fouillard",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de fibre optique",
+        "description": "sur voirie",
         "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
@@ -18515,12 +18247,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.678537772738182,
-            48.08903971574752
+            -1.586268868467207,
+            48.161305856599434
           ],
           [
-            -1.678304692474364,
-            48.08902780290884
+            -1.586025982365346,
+            48.161177568704666
           ]
         ]
       },
@@ -18528,14 +18260,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "83 Boulevard Albert 1er",
-        "commune": "35238 - Rennes",
+        "route": "1 Allée de Bourgogne",
+        "commune": "35334 - Thorigné-Fouillard",
         "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages de télécommunications",
-        "date_heure": "2026-12-16T00:00:00+00:00"
+        "description": "sur voirie",
+        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -18565,6 +18297,35 @@
         "statut": "Actif",
         "description": "sur réseaux ou ouvrages électriques",
         "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.606196656443321,
+            48.0457379534534
+          ],
+          [
+            -1.606295433270108,
+            48.04562136195884
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "du 15 au 19 Rue du Boël",
+        "commune": "35352 - Vern-sur-Seiche",
+        "type_coupure": "Neutralisation de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "base de vie et de livraison",
+        "date_heure": "2026-07-02T00:00:00+00:00"
       }
     },
     {
@@ -20042,35 +19803,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.606196656443321,
-            48.0457379534534
-          ],
-          [
-            -1.606295433270108,
-            48.04562136195884
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "du 15 au 19 Rue du Boël",
-        "commune": "35352 - Vern-sur-Seiche",
-        "type_coupure": "Neutralisation de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "base de vie et de livraison",
-        "date_heure": "2026-07-02T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             -1.679281308015099,
             48.11726058054757
           ],
@@ -20286,6 +20018,35 @@
         "statut": "Actif",
         "description": "de construction de bâtiment",
         "date_heure": "2026-09-28T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.678537772738182,
+            48.08903971574752
+          ],
+          [
+            -1.678304692474364,
+            48.08902780290884
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "83 Boulevard Albert 1er",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-16T00:00:00+00:00"
       }
     },
     {
@@ -21087,6 +20848,35 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.66799766100283,
+            48.119057009095044
+          ],
+          [
+            -1.668095373566704,
+            48.11900292095973
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "101 Rue Jean Guéhenno",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de grutage",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.668175781448987,
             48.11887266295172
           ],
@@ -21153,35 +20943,6 @@
         "statut": "Actif",
         "description": "élagage d'arbres",
         "date_heure": "2026-12-22T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.643810559228658,
-            48.10751599031785
-          ],
-          [
-            -1.645310659204492,
-            48.10732523985437
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue Chardonnet",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation alternée",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "",
-        "date_heure": "2026-12-18T00:00:00+00:00"
       }
     },
     {
@@ -21973,28 +21734,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.647047215685382,
-            48.02845963696284
+            -1.672064373490042,
+            48.10555973738534
           ],
           [
-            -1.646938227581283,
-            48.02843511323417
-          ],
-          [
-            -1.646783671531778,
-            48.02836147099891
-          ],
-          [
-            -1.646731723930459,
-            48.02829656210057
-          ],
-          [
-            -1.64670865448891,
-            48.02825368060299
-          ],
-          [
-            -1.646605139141556,
-            48.02819214767406
+            -1.67219472776187,
+            48.10528749405626
           ]
         ]
       },
@@ -22002,109 +21747,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "la Simonais",
-        "commune": "35266 - Saint-Erblon",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-17T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.647047215685382,
-            48.02845963696284
-          ],
-          [
-            -1.647167091800126,
-            48.02850188114358
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "la Simonais",
-        "commune": "35266 - Saint-Erblon",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-17T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.647544150495889,
-            48.027972020519826
-          ],
-          [
-            -1.647484593396353,
-            48.028039499592964
-          ],
-          [
-            -1.647157827826857,
-            48.028368760421564
-          ],
-          [
-            -1.647047215685382,
-            48.02845963696284
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-2",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "la Simonais",
-        "commune": "35266 - Saint-Erblon",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-17T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.698727882708287,
-            48.086100531544815
-          ],
-          [
-            -1.69859786855992,
-            48.08596505123746
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "du 34bis au 36 Rue Frédéric Le Guyader",
+        "route": "53 Rue Jean-Marie Duhamel",
         "commune": "35238 - Rennes",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'eau potable",
-        "date_heure": "2026-12-21T00:00:00+00:00"
+        "description": "",
+        "date_heure": "2026-12-18T00:00:00+00:00"
       }
     },
     {
@@ -22113,12 +21763,40 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.638475368647794,
-            48.1787282807196
+            -1.723077297434702,
+            48.05022222232098
           ],
           [
-            -1.637339323074904,
-            48.178665637363
+            -1.723455080011104,
+            48.05037669322057
+          ],
+          [
+            -1.723826308273689,
+            48.05048174309924
+          ],
+          [
+            -1.724318128768015,
+            48.05060660280044
+          ],
+          [
+            -1.725073710012036,
+            48.050798418486764
+          ],
+          [
+            -1.725429467313056,
+            48.05085506646113
+          ],
+          [
+            -1.725708051347652,
+            48.05088976580316
+          ],
+          [
+            -1.726438810769057,
+            48.05097509966605
+          ],
+          [
+            -1.726817531393666,
+            48.05099726048455
           ]
         ]
       },
@@ -22126,13 +21804,13 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Allée du Chêne Flaux, du Rond-point jusqu'au 3,du 6 au 17 Allée du Domaine,du 8 au 12 Avenue de Moretonhampstead",
-        "commune": "35024 - Betton",
+        "route": "Route de Lormandière",
+        "commune": "35066 - Chartres-de-Bretagne",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de réhabilitation du réseau d'assainissement (chemisage)",
+        "description": "sur réseaux ou ouvrages de télécommunications",
         "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
@@ -22142,12 +21820,44 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.648284900861892,
-            48.179325013754486
+            -1.718720320964614,
+            48.04884606602353
           ],
           [
-            -1.648988126354896,
-            48.179443040205875
+            -1.719042803625319,
+            48.04899559942408
+          ],
+          [
+            -1.719359274746801,
+            48.04910822154594
+          ],
+          [
+            -1.719691898483474,
+            48.04919540734156
+          ],
+          [
+            -1.720415626513536,
+            48.04937784245807
+          ],
+          [
+            -1.72107702173812,
+            48.049596600575974
+          ],
+          [
+            -1.722109743344602,
+            48.04986378630028
+          ],
+          [
+            -1.722574402765418,
+            48.050009233123326
+          ],
+          [
+            -1.722766177422329,
+            48.05008830272797
+          ],
+          [
+            -1.723077297434702,
+            48.05022222232098
           ]
         ]
       },
@@ -22155,13 +21865,13 @@
         "id": "rm-undefined-1",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Allée du Chêne Flaux, du Rond-point jusqu'au 3,du 6 au 17 Allée du Domaine,du 8 au 12 Avenue de Moretonhampstead",
-        "commune": "35024 - Betton",
+        "route": "Route de Lormandière",
+        "commune": "35066 - Chartres-de-Bretagne",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de réhabilitation du réseau d'assainissement (chemisage)",
+        "description": "sur réseaux ou ouvrages de télécommunications",
         "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
@@ -22171,12 +21881,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.646866382251912,
-            48.17958500703857
+            -1.717160698429487,
+            48.04804506182763
           ],
           [
-            -1.646836782839757,
-            48.17953692606186
+            -1.717408437347351,
+            48.048129474241705
+          ],
+          [
+            -1.717828530605485,
+            48.04836524034394
+          ],
+          [
+            -1.718720320964614,
+            48.04884606602353
           ]
         ]
       },
@@ -22184,13 +21902,13 @@
         "id": "rm-undefined-2",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Allée du Chêne Flaux, du Rond-point jusqu'au 3,du 6 au 17 Allée du Domaine,du 8 au 12 Avenue de Moretonhampstead",
-        "commune": "35024 - Betton",
+        "route": "Route de Lormandière",
+        "commune": "35066 - Chartres-de-Bretagne",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de réhabilitation du réseau d'assainissement (chemisage)",
+        "description": "sur réseaux ou ouvrages de télécommunications",
         "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
@@ -22200,12 +21918,183 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.586268868467207,
-            48.161305856599434
+            -1.726817531393666,
+            48.05099726048455
           ],
           [
-            -1.586025982365346,
-            48.161177568704666
+            -1.727060367511214,
+            48.0508150422828
+          ],
+          [
+            -1.727205378776808,
+            48.05066348378321
+          ],
+          [
+            -1.727275178369917,
+            48.050529224513554
+          ],
+          [
+            -1.727334402400786,
+            48.05030840179864
+          ],
+          [
+            -1.727368636355326,
+            48.05024002218097
+          ],
+          [
+            -1.727445074359476,
+            48.050134268591414
+          ],
+          [
+            -1.727600959815593,
+            48.04998581222669
+          ],
+          [
+            -1.728152713998477,
+            48.0494901938614
+          ],
+          [
+            -1.728669657506145,
+            48.04899104958896
+          ],
+          [
+            -1.728711653042571,
+            48.04889636328876
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-3",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Route de Lormandière",
+        "commune": "35066 - Chartres-de-Bretagne",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.713432129508342,
+            48.04718286179976
+          ],
+          [
+            -1.713578497402481,
+            48.047291952095385
+          ],
+          [
+            -1.713900778541356,
+            48.0473993333913
+          ],
+          [
+            -1.714267007388575,
+            48.04752926224866
+          ],
+          [
+            -1.714344739324154,
+            48.04756090905295
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-4",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Route de Lormandière",
+        "commune": "35066 - Chartres-de-Bretagne",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.714344739324154,
+            48.04756090905295
+          ],
+          [
+            -1.714437985506201,
+            48.04759252984801
+          ],
+          [
+            -1.714615701557097,
+            48.047639629468925
+          ],
+          [
+            -1.714954249594806,
+            48.04770885026016
+          ],
+          [
+            -1.715291890865796,
+            48.04777810822465
+          ],
+          [
+            -1.715737422869174,
+            48.047859436863575
+          ],
+          [
+            -1.716626655322792,
+            48.04800199383027
+          ],
+          [
+            -1.717160698429487,
+            48.04804506182763
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-5",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Route de Lormandière",
+        "commune": "35066 - Chartres-de-Bretagne",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.695744216530947,
+            48.13322007649247
+          ],
+          [
+            -1.695856524898292,
+            48.13338782642373
+          ],
+          [
+            -1.695981654834157,
+            48.13363089666594
+          ],
+          [
+            -1.696034125477532,
+            48.133679309482325
+          ],
+          [
+            -1.697333977845295,
+            48.134690965482704
           ]
         ]
       },
@@ -22213,14 +22102,818 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "1 Allée de Bourgogne",
-        "commune": "35334 - Thorigné-Fouillard",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.696847214775405,
+            48.13420042052301
+          ],
+          [
+            -1.697422445507874,
+            48.134644604544874
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.697422445507874,
+            48.134644604544874
+          ],
+          [
+            -1.697785272941512,
+            48.13492857380386
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-2",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.697333977845295,
+            48.134690965482704
+          ],
+          [
+            -1.697549049943411,
+            48.13485834767674
+          ],
+          [
+            -1.697646902402907,
+            48.13487733120804
+          ],
+          [
+            -1.697998160859909,
+            48.13518383171694
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-3",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.697785272941512,
+            48.13492857380386
+          ],
+          [
+            -1.698045082439038,
+            48.13511939894517
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-4",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.698045082439038,
+            48.13511939894517
+          ],
+          [
+            -1.698778082651468,
+            48.13478464506579
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-5",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.698234896958614,
+            48.1353216505147
+          ],
+          [
+            -1.69902908495724,
+            48.134951083322164
+          ],
+          [
+            -1.69912173774625,
+            48.13489837078695
+          ],
+          [
+            -1.699149700253825,
+            48.13484696219964
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-6",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.698778082651468,
+            48.13478464506579
+          ],
+          [
+            -1.698969416881268,
+            48.1346941053207
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-7",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.699149700253825,
+            48.13484696219964
+          ],
+          [
+            -1.699156516118809,
+            48.13483443134252
+          ],
+          [
+            -1.699185511619145,
+            48.134776363820954
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-8",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.698969416881268,
+            48.1346941053207
+          ],
+          [
+            -1.699108494993924,
+            48.13453188119883
+          ],
+          [
+            -1.699211405604215,
+            48.13444176864689
+          ],
+          [
+            -1.699329314185891,
+            48.13439113438345
+          ],
+          [
+            -1.699979876969511,
+            48.134307284343386
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-9",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.699185511619145,
+            48.134776363820954
+          ],
+          [
+            -1.699235493769161,
+            48.134676267287674
+          ],
+          [
+            -1.699340282882374,
+            48.13462305875989
+          ],
+          [
+            -1.699532006235795,
+            48.134588044214624
+          ],
+          [
+            -1.700001645878574,
+            48.134528083527876
+          ],
+          [
+            -1.70024290422004,
+            48.134501916681955
+          ],
+          [
+            -1.700322531211766,
+            48.13449717445369
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-10",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.699979876969511,
+            48.134307284343386
+          ],
+          [
+            -1.700276624856707,
+            48.13427226960708
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-11",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.700276624856707,
+            48.13427226960708
+          ],
+          [
+            -1.700748236111062,
+            48.13421662020757
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-12",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.700322531211766,
+            48.13449717445369
+          ],
+          [
+            -1.700388301191264,
+            48.13449325744102
+          ],
+          [
+            -1.700493982379098,
+            48.134494375525456
+          ],
+          [
+            -1.700787492941767,
+            48.13450684550894
+          ],
+          [
+            -1.700882163293314,
+            48.13450529220915
+          ],
+          [
+            -1.700974134360167,
+            48.134482909022516
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-13",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.700748236111062,
+            48.13421662020757
+          ],
+          [
+            -1.700877835711348,
+            48.134201327294235
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-14",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.700974134360167,
+            48.134482909022516
+          ],
+          [
+            -1.701160822428633,
+            48.13443722462588
+          ],
+          [
+            -1.701396845755971,
+            48.13437593251788
+          ],
+          [
+            -1.701536152822863,
+            48.1343524582554
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-15",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.700877835711348,
+            48.134201327294235
+          ],
+          [
+            -1.701489786278674,
+            48.134129114279276
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-16",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.701536152822863,
+            48.1343524582554
+          ],
+          [
+            -1.701687561668255,
+            48.13433550928558
+          ],
+          [
+            -1.701894262422772,
+            48.13430888994076
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-17",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.701489786278674,
+            48.134129114279276
+          ],
+          [
+            -1.702147422839544,
+            48.134049557225005
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-18",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.701894262422772,
+            48.13430888994076
+          ],
+          [
+            -1.702171525535184,
+            48.13427719170325
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-19",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.702171525535184,
+            48.13427719170325
+          ],
+          [
+            -1.702242031437729,
+            48.134270712866375
+          ],
+          [
+            -1.702524809544407,
+            48.13423830060635
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-20",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.702147422839544,
+            48.134049557225005
+          ],
+          [
+            -1.702467666460377,
+            48.13401081456299
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-21",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.702524809544407,
+            48.13423830060635
+          ],
+          [
+            -1.702881016872206,
+            48.134195830683716
+          ],
+          [
+            -1.702959878154729,
+            48.134171662071346
+          ],
+          [
+            -1.703055861328563,
+            48.13413251305542
+          ],
+          [
+            -1.70311616147198,
+            48.13409196681514
+          ],
+          [
+            -1.703511174691248,
+            48.13375579058476
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-22",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.702467666460377,
+            48.13401081456299
+          ],
+          [
+            -1.70252591221606,
+            48.13400376796655
+          ],
+          [
+            -1.70260864546289,
+            48.133973658595856
+          ],
+          [
+            -1.703206741362794,
+            48.13345324596689
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-23",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue Germaine Dulac, de la Rue Robert Duvivier jusqu'à l'Avenue Jacqueline de Romilly,Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à la Rue Aurelie Nemours",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'aménagement de chaussée",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.742938262566911,
+            48.10578135366982
+          ],
+          [
+            -1.742520685757484,
+            48.105710971125774
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "du 8 au 6 Rue de Montigné, accès au parking fermé, Rue Fontaine de Montigné, accès au parking depuis la Route de Lorient : Fermé",
+        "commune": "35353 - Vezin-le-Coquet",
+        "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
         "description": "sur voirie",
-        "date_heure": "2026-12-21T00:00:00+00:00"
+        "date_heure": "2026-07-29T00:00:00+00:00"
       }
     },
     {
@@ -22229,41 +22922,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.650995377796523,
-            48.11532837351708
+            -1.742807174349255,
+            48.105067115451405
           ],
           [
-            -1.650489154215772,
-            48.11542742134849
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "du 10 au 16 Rue Jeanne Jugan Les deux côtés",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de grutage",
-        "date_heure": "2026-12-22T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651002911834133,
-            48.11534563985968
-          ],
-          [
-            -1.650496688098531,
-            48.115444687723866
+            -1.742629751875589,
+            48.10506817704695
           ]
         ]
       },
@@ -22271,14 +22935,14 @@
         "id": "rm-undefined-1",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "du 10 au 16 Rue Jeanne Jugan Les deux côtés",
-        "commune": "35238 - Rennes",
+        "route": "du 8 au 6 Rue de Montigné, accès au parking fermé, Rue Fontaine de Montigné, accès au parking depuis la Route de Lorient : Fermé",
+        "commune": "35353 - Vezin-le-Coquet",
         "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de grutage",
-        "date_heure": "2026-12-22T00:00:00+00:00"
+        "description": "sur voirie",
+        "date_heure": "2026-07-29T00:00:00+00:00"
       }
     },
     {
@@ -23032,6 +23696,51 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.686825474850949,
+            48.154853329070164
+          ],
+          [
+            -1.686653686846614,
+            48.154167625827604
+          ],
+          [
+            -1.68675599026873,
+            48.15390440096665
+          ],
+          [
+            -1.686856323249473,
+            48.15380457566267
+          ],
+          [
+            -1.687243069543339,
+            48.1538000869925
+          ],
+          [
+            -1.687352589328374,
+            48.153801257748626
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rond-point Robert Schuman, de la Rue du Général de Gaulle jusqu'au Boulevard Robert Schuman, Rue du Général de Gaulle",
+        "commune": "35278 - Saint-Grégoire",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "élagage d'arbres",
+        "date_heure": "2026-12-22T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.698195796908773,
             48.10512679147498
           ],
@@ -23090,6 +23799,35 @@
         "statut": "Actif",
         "description": "sur réseaux ou ouvrages électriques",
         "date_heure": "2026-12-15T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.67939562573274,
+            48.1194971090169
+          ],
+          [
+            -1.679497370099748,
+            48.11952907232019
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "13 Rue Saint-Martin sur une vingtaine de mètres",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "pour la mise en place de conteneurs de tri sélectif",
+        "date_heure": "2026-02-13T00:00:00+00:00"
       }
     },
     {
@@ -24300,64 +25038,6 @@
         "statut": "Actif",
         "description": "sur réseaux ou ouvrages de fibre optique",
         "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.742938262566911,
-            48.10578135366982
-          ],
-          [
-            -1.742520685757484,
-            48.105710971125774
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "du 8 au 6 Rue de Montigné, accès au parking fermé, Rue Fontaine de Montigné, accès au parking depuis la Route de Lorient : Fermé",
-        "commune": "35353 - Vezin-le-Coquet",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur voirie",
-        "date_heure": "2026-07-29T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.742807174349255,
-            48.105067115451405
-          ],
-          [
-            -1.742629751875589,
-            48.10506817704695
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "du 8 au 6 Rue de Montigné, accès au parking fermé, Rue Fontaine de Montigné, accès au parking depuis la Route de Lorient : Fermé",
-        "commune": "35353 - Vezin-le-Coquet",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur voirie",
-        "date_heure": "2026-07-29T00:00:00+00:00"
       }
     },
     {
@@ -25924,35 +26604,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.67939562573274,
-            48.1194971090169
-          ],
-          [
-            -1.679497370099748,
-            48.11952907232019
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "13 Rue Saint-Martin sur une vingtaine de mètres",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "pour la mise en place de conteneurs de tri sélectif",
-        "date_heure": "2026-02-13T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             -1.6814258716753,
             48.12117914832609
           ],
@@ -25974,35 +26625,6 @@
         "statut": "Actif",
         "description": "D'installation d'une Base vie et zone d'une zone de  stockage pour les entreprises intervenantes sur le chantier d'aménagement de voirie rue de l'Hotel Dieu et la rue de Saint Malo",
         "date_heure": "2026-09-28T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.660654476777492,
-            48.119160338716874
-          ],
-          [
-            -1.66035570251013,
-            48.118784843208594
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Boulevard de Metz, du 84 jusqu'à la Rue Zacharie Roussin dans les deux sens",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation interdite",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de grutage",
-        "date_heure": "2026-12-22T00:00:00+00:00"
       }
     },
     {
@@ -26036,39 +26658,6 @@
         "statut": "Actif",
         "description": "de réaménagement de voirie",
         "date_heure": "2026-12-14T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.654286501478648,
-            48.09401360565996
-          ],
-          [
-            -1.654286770748107,
-            48.09401227627902
-          ],
-          [
-            -1.654286250702708,
-            48.09396057675006
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "face au 2 Square Docteur Fernand Jacq",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation alternée",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'eau potable",
-        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -26408,6 +26997,39 @@
         "statut": "Actif",
         "description": "",
         "date_heure": "2026-07-31T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.678570318293718,
+            48.101640895713125
+          ],
+          [
+            -1.678591666454645,
+            48.10176797982388
+          ],
+          [
+            -1.676485212781493,
+            48.10204192253365
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Louis Blériot",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Mise en impasse",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de construction de bâtiment",
+        "date_heure": "2024-12-04T00:00:00+00:00"
       }
     },
     {
@@ -28237,16 +28859,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.678570318293718,
-            48.101640895713125
+            -1.698727882708287,
+            48.086100531544815
           ],
           [
-            -1.678591666454645,
-            48.10176797982388
-          ],
-          [
-            -1.676485212781493,
-            48.10204192253365
+            -1.69859786855992,
+            48.08596505123746
           ]
         ]
       },
@@ -28254,42 +28872,13 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Rue Louis Blériot",
+        "route": "du 34bis au 36 Rue Frédéric Le Guyader",
         "commune": "35238 - Rennes",
-        "type_coupure": "Mise en impasse",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2024-12-04T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.697146213478048,
-            48.106345561007736
-          ],
-          [
-            -1.697093545859511,
-            48.10623369901302
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "19 Rue Malaguti",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation interdite",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de construction de bâtiment",
+        "description": "sur réseaux ou ouvrages d'eau potable",
         "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
@@ -28299,12 +28888,16 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.650995377796523,
-            48.11532837351708
+            -1.549908596296079,
+            48.04300728405417
           ],
           [
-            -1.650489154215772,
-            48.11542742134849
+            -1.549893176341767,
+            48.0430633608011
+          ],
+          [
+            -1.549860346458675,
+            48.043326746301084
           ]
         ]
       },
@@ -28312,138 +28905,59 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "du 10 au 16 Rue Jeanne Jugan Les deux côtés",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation interdite",
+        "route": "du 12 au 16 Placis de la Grée Barel",
+        "commune": "35204 - Nouvoitou",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de grutage",
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.686825474850949,
+            48.154853329070164
+          ],
+          [
+            -1.686653686846614,
+            48.154167625827604
+          ],
+          [
+            -1.68675599026873,
+            48.15390440096665
+          ],
+          [
+            -1.686856323249473,
+            48.15380457566267
+          ],
+          [
+            -1.687243069543339,
+            48.1538000869925
+          ],
+          [
+            -1.687352589328374,
+            48.153801257748626
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rond-point Robert Schuman, de la Rue du Général de Gaulle jusqu'au Boulevard Robert Schuman, Rue du Général de Gaulle",
+        "commune": "35278 - Saint-Grégoire",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "élagage d'arbres",
         "date_heure": "2026-12-22T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651002911834133,
-            48.11534563985968
-          ],
-          [
-            -1.650496688098531,
-            48.115444687723866
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "du 10 au 16 Rue Jeanne Jugan Les deux côtés",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation interdite",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de grutage",
-        "date_heure": "2026-12-22T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.698195796908773,
-            48.10512679147498
-          ],
-          [
-            -1.698222895892205,
-            48.10444826414165
-          ],
-          [
-            -1.6982007714489,
-            48.104415107072334
-          ],
-          [
-            -1.69738976110852,
-            48.103605277669814
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Alexandre Duval, du Boulevard Voltaire jusqu'à la Rue Clémence Royer",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-15T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.69738976110852,
-            48.103605277669814
-          ],
-          [
-            -1.697085397064908,
-            48.103594375350866
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Alexandre Duval, du Boulevard Voltaire jusqu'à la Rue Clémence Royer",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-15T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.697146213478048,
-            48.106345561007736
-          ],
-          [
-            -1.697093545859511,
-            48.10623369901302
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "19 Rue Malaguti",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -28522,12 +29036,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.586268868467207,
-            48.161305856599434
+            -1.692633393313618,
+            48.08768455510715
           ],
           [
-            -1.586025982365346,
-            48.161177568704666
+            -1.692652395938435,
+            48.087581161686856
           ]
         ]
       },
@@ -28535,13 +29049,13 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "1 Allée de Bourgogne",
-        "commune": "35334 - Thorigné-Fouillard",
+        "route": "12 Allée Simone Weil",
+        "commune": "35238 - Rennes",
         "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "sur voirie",
+        "description": "sur réseaux ou ouvrages de télécommunications",
         "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
@@ -28551,12 +29065,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.654265908012471,
-            48.15051754956415
+            -1.698195796908773,
+            48.10512679147498
           ],
           [
-            -1.654502489237989,
-            48.15094724249168
+            -1.698222895892205,
+            48.10444826414165
+          ],
+          [
+            -1.6982007714489,
+            48.104415107072334
+          ],
+          [
+            -1.69738976110852,
+            48.103605277669814
           ]
         ]
       },
@@ -28564,43 +29086,14 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Rue des Sources",
-        "commune": "35278 - Saint-Grégoire",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "aménagement d'une plateforme pour base vie chantier suppression PN4",
-        "date_heure": "2025-09-22T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.69291753747086,
-            48.13328959512795
-          ],
-          [
-            -1.693652420087328,
-            48.13234699592424
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Amiral Gaspard de Coligny, du Boulevard de la Robiquette jusqu'à l'Avenue Germaine Dulac",
+        "route": "Rue Alexandre Duval, du Boulevard Voltaire jusqu'à la Rue Clémence Royer",
         "commune": "35238 - Rennes",
         "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2025-10-09T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-15T00:00:00+00:00"
       }
     },
     {
@@ -28609,20 +29102,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.693652420087328,
-            48.13234699592424
+            -1.69738976110852,
+            48.103605277669814
           ],
           [
-            -1.693754551487008,
-            48.13225199940359
-          ],
-          [
-            -1.693886365636467,
-            48.13217994052599
-          ],
-          [
-            -1.694231181489816,
-            48.13208336614454
+            -1.697085397064908,
+            48.103594375350866
           ]
         ]
       },
@@ -28630,43 +29115,14 @@
         "id": "rm-undefined-1",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Rue Amiral Gaspard de Coligny, du Boulevard de la Robiquette jusqu'à l'Avenue Germaine Dulac",
+        "route": "Rue Alexandre Duval, du Boulevard Voltaire jusqu'à la Rue Clémence Royer",
         "commune": "35238 - Rennes",
         "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2025-10-09T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.694231181489816,
-            48.13208336614454
-          ],
-          [
-            -1.695139386218564,
-            48.131900048675426
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-2",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Amiral Gaspard de Coligny, du Boulevard de la Robiquette jusqu'à l'Avenue Germaine Dulac",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2025-10-09T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-15T00:00:00+00:00"
       }
     },
     {
@@ -29448,96 +29904,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.825993908470783,
-            48.114340741580676
-          ],
-          [
-            -1.826160299302164,
-            48.11483889026913
-          ],
-          [
-            -1.826235468930489,
-            48.11506982586885
-          ],
-          [
-            -1.826324181569317,
-            48.115359014857816
-          ],
-          [
-            -1.82636644493284,
-            48.11548664504088
-          ],
-          [
-            -1.826425683853974,
-            48.11557426654336
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "au droit de \" le Vieux Four\"",
-        "commune": "35131 - l'Hermitage, 35196 - Mordelles",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.824956196728689,
-            48.114581364320905
-          ],
-          [
-            -1.825083822877666,
-            48.11459475856979
-          ],
-          [
-            -1.825202001465843,
-            48.11457620939619
-          ],
-          [
-            -1.825531826487218,
-            48.114453644681284
-          ],
-          [
-            -1.825804348310045,
-            48.11436931318933
-          ],
-          [
-            -1.825993908470783,
-            48.114340741580676
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "au droit de \" le Vieux Four\"",
-        "commune": "35131 - l'Hermitage, 35196 - Mordelles",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             -1.650635357778038,
             48.08522297072603
           ],
@@ -29559,6 +29925,64 @@
         "statut": "Actif",
         "description": "de declassement",
         "date_heure": "2026-01-19T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.64477459501859,
+            48.09048740094317
+          ],
+          [
+            -1.64478834334344,
+            48.09056375418757
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "171 Rue de Vern",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "désaffectation de parcelle",
+        "date_heure": "2025-12-04T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.654265908012471,
+            48.15051754956415
+          ],
+          [
+            -1.654502489237989,
+            48.15094724249168
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue des Sources",
+        "commune": "35278 - Saint-Grégoire",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "aménagement d'une plateforme pour base vie chantier suppression PN4",
+        "date_heure": "2025-09-22T00:00:00+00:00"
       }
     },
     {
@@ -30275,6 +30699,96 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.825993908470783,
+            48.114340741580676
+          ],
+          [
+            -1.826160299302164,
+            48.11483889026913
+          ],
+          [
+            -1.826235468930489,
+            48.11506982586885
+          ],
+          [
+            -1.826324181569317,
+            48.115359014857816
+          ],
+          [
+            -1.82636644493284,
+            48.11548664504088
+          ],
+          [
+            -1.826425683853974,
+            48.11557426654336
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "au droit de \" le Vieux Four\"",
+        "commune": "35131 - l'Hermitage, 35196 - Mordelles",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.824956196728689,
+            48.114581364320905
+          ],
+          [
+            -1.825083822877666,
+            48.11459475856979
+          ],
+          [
+            -1.825202001465843,
+            48.11457620939619
+          ],
+          [
+            -1.825531826487218,
+            48.114453644681284
+          ],
+          [
+            -1.825804348310045,
+            48.11436931318933
+          ],
+          [
+            -1.825993908470783,
+            48.114340741580676
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "au droit de \" le Vieux Four\"",
+        "commune": "35131 - l'Hermitage, 35196 - Mordelles",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-07T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.686348812420398,
             48.110070554004196
           ],
@@ -30378,12 +30892,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.64477459501859,
-            48.09048740094317
+            -1.698727882708287,
+            48.086100531544815
           ],
           [
-            -1.64478834334344,
-            48.09056375418757
+            -1.69859786855992,
+            48.08596505123746
           ]
         ]
       },
@@ -30391,42 +30905,13 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "171 Rue de Vern",
+        "route": "du 34bis au 36 Rue Frédéric Le Guyader",
         "commune": "35238 - Rennes",
         "type_coupure": "Interdiction de stationnement",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "désaffectation de parcelle",
-        "date_heure": "2025-12-04T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.66799766100283,
-            48.119057009095044
-          ],
-          [
-            -1.668095373566704,
-            48.11900292095973
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "101 Rue Jean Guéhenno",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de grutage",
+        "description": "sur réseaux ou ouvrages d'eau potable",
         "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
@@ -30436,12 +30921,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.665758255758963,
-            48.108944372143675
+            -1.69291753747086,
+            48.13328959512795
           ],
           [
-            -1.665743083343598,
-            48.1090787398954
+            -1.693652420087328,
+            48.13234699592424
           ]
         ]
       },
@@ -30449,14 +30934,113 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "du 12 au 14 Boulevard René Laënnec",
+        "route": "Rue Amiral Gaspard de Coligny, du Boulevard de la Robiquette jusqu'à l'Avenue Germaine Dulac",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de construction de bâtiment",
+        "date_heure": "2025-10-09T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.693652420087328,
+            48.13234699592424
+          ],
+          [
+            -1.693754551487008,
+            48.13225199940359
+          ],
+          [
+            -1.693886365636467,
+            48.13217994052599
+          ],
+          [
+            -1.694231181489816,
+            48.13208336614454
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Amiral Gaspard de Coligny, du Boulevard de la Robiquette jusqu'à l'Avenue Germaine Dulac",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de construction de bâtiment",
+        "date_heure": "2025-10-09T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.694231181489816,
+            48.13208336614454
+          ],
+          [
+            -1.695139386218564,
+            48.131900048675426
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-2",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Amiral Gaspard de Coligny, du Boulevard de la Robiquette jusqu'à l'Avenue Germaine Dulac",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de construction de bâtiment",
+        "date_heure": "2025-10-09T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.654286501478648,
+            48.09401360565996
+          ],
+          [
+            -1.654286770748107,
+            48.09401227627902
+          ],
+          [
+            -1.654286250702708,
+            48.09396057675006
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "face au 2 Square Docteur Fernand Jacq",
         "commune": "35238 - Rennes",
         "type_coupure": "Circulation alternée",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "de grutage",
-        "date_heure": "2026-12-22T00:00:00+00:00"
+        "description": "sur réseaux ou ouvrages d'eau potable",
+        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -31357,12 +31941,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.648453697779371,
-            48.019824404001724
+            -1.697146213478048,
+            48.106345561007736
           ],
           [
-            -1.648241755167988,
-            48.01984445070126
+            -1.697093545859511,
+            48.10623369901302
           ]
         ]
       },
@@ -31370,14 +31954,130 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "21 Rue de l'Ise",
-        "commune": "35266 - Saint-Erblon",
+        "route": "19 Rue Malaguti",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation interdite",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de construction de bâtiment",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.638475368647794,
+            48.1787282807196
+          ],
+          [
+            -1.637339323074904,
+            48.178665637363
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Allée du Chêne Flaux, du Rond-point jusqu'au 3,du 6 au 17 Allée du Domaine,du 8 au 12 Avenue de Moretonhampstead",
+        "commune": "35024 - Betton",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de réhabilitation du réseau d'assainissement (chemisage)",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.648284900861892,
+            48.179325013754486
+          ],
+          [
+            -1.648988126354896,
+            48.179443040205875
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Allée du Chêne Flaux, du Rond-point jusqu'au 3,du 6 au 17 Allée du Domaine,du 8 au 12 Avenue de Moretonhampstead",
+        "commune": "35024 - Betton",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de réhabilitation du réseau d'assainissement (chemisage)",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.646866382251912,
+            48.17958500703857
+          ],
+          [
+            -1.646836782839757,
+            48.17953692606186
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-2",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Allée du Chêne Flaux, du Rond-point jusqu'au 3,du 6 au 17 Allée du Domaine,du 8 au 12 Avenue de Moretonhampstead",
+        "commune": "35024 - Betton",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de réhabilitation du réseau d'assainissement (chemisage)",
+        "date_heure": "2026-12-21T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.662976065501338,
+            48.03385598817428
+          ],
+          [
+            -1.662884192853289,
+            48.03377152440214
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "24 Rue de Saint-Erblon",
+        "commune": "35206 - Noyal-Châtillon-sur-Seiche",
         "type_coupure": "Rétrécissement temporaire de largeur de voie",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
         "description": "sur réseaux ou ouvrages de fibre optique",
-        "date_heure": "2026-12-22T00:00:00+00:00"
+        "date_heure": "2026-12-21T00:00:00+00:00"
       }
     },
     {
@@ -31448,28 +32148,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.686825474850949,
-            48.154853329070164
+            -1.655178632966394,
+            48.130655222534905
           ],
           [
-            -1.686653686846614,
-            48.154167625827604
-          ],
-          [
-            -1.68675599026873,
-            48.15390440096665
-          ],
-          [
-            -1.686856323249473,
-            48.15380457566267
-          ],
-          [
-            -1.687243069543339,
-            48.1538000869925
-          ],
-          [
-            -1.687352589328374,
-            48.153801257748626
+            -1.655158881621879,
+            48.13066165892403
           ]
         ]
       },
@@ -31477,14 +32161,142 @@
         "id": "rm-undefined-0",
         "source": "Rennes Métropole",
         "gestionnaire": "Rennes Métropole",
-        "route": "Rond-point Robert Schuman, de la Rue du Général de Gaulle jusqu'au Boulevard Robert Schuman, Rue du Général de Gaulle",
-        "commune": "35278 - Saint-Grégoire",
-        "type_coupure": "Interdiction de stationnement",
+        "route": "Rue Alexandre Lefas, du 12 jusqu'à l'Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Sens interdit (ou sens unique)",
         "cause": "Travaux",
         "priorite": "Moyenne",
         "statut": "Actif",
-        "description": "élagage d'arbres",
-        "date_heure": "2026-12-22T00:00:00+00:00"
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.655158881621879,
+            48.13066165892403
+          ],
+          [
+            -1.654225735493482,
+            48.130967948389824
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Alexandre Lefas, du 12 jusqu'à l'Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Sens interdit (ou sens unique)",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.654225735493482,
+            48.130967948389824
+          ],
+          [
+            -1.653623587881615,
+            48.13116100163044
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-2",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Alexandre Lefas, du 12 jusqu'à l'Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Sens interdit (ou sens unique)",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.653623587881615,
+            48.13116100163044
+          ],
+          [
+            -1.653137867335749,
+            48.13132055681752
+          ],
+          [
+            -1.652973303714585,
+            48.131351356933614
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-3",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Alexandre Lefas, du 12 jusqu'à l'Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Sens interdit (ou sens unique)",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652973303714585,
+            48.131351356933614
+          ],
+          [
+            -1.652875032631556,
+            48.13137020434997
+          ],
+          [
+            -1.652685018443849,
+            48.13137662876079
+          ],
+          [
+            -1.652007394195009,
+            48.131386554998606
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-4",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Alexandre Lefas, du 12 jusqu'à l'Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Sens interdit (ou sens unique)",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
       }
     },
     {
@@ -31960,15 +32772,44 @@
         "description": "sur réseaux ou ouvrages électriques",
         "date_heure": "2026-12-07T00:00:00+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652684340229389,
+            48.12528482660331
+          ],
+          [
+            -1.652445980139581,
+            48.12522673960418
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Sophie Michel face à l'installation de chantier pour permettre à la double circulation des véhicules dans la rue",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "d'installation de chantier",
+        "date_heure": "2026-10-05T00:00:00+00:00"
+      }
     }
   ],
   "metadata": {
-    "generated": "2026-12-22T07:23:53.449Z",
+    "generated": "2026-12-22T15:13:34.874Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 524,
+    "total_count": 549,
     "sources": {
       "grist_35": 89,
-      "cd44": 16,
+      "cd44": 18,
       "rennes_metropole": 100
     }
   }
