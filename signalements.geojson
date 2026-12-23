@@ -16455,6 +16455,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.427252065987356,
+          47.243045100745796
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "D215 / Saint-Julien-de-Concelles",
+        "commune": "Basse-Goulaine / Saint-Julien",
+        "type_coupure": "Accident",
+        "cause": "Accident",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Accident",
+        "date_heure": "23-12-2026 20:36:53"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.1785588952114647,
           47.298352724383626
         ]
@@ -36462,12 +36485,12 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-23T15:32:46.093Z",
+    "generated": "2026-12-23T21:05:56.680Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 659,
+    "total_count": 660,
     "sources": {
       "grist_35": 89,
-      "cd44": 18,
+      "cd44": 19,
       "rennes_metropole": 100
     }
   }
