@@ -190,52 +190,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.2619522176529425,
-          47.4470067702215
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "Accident / D14 / Mésanger",
-        "commune": "Commune",
-        "type_coupure": "Tous les véhicules",
-        "cause": "Déviation",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Déviation",
-        "date_heure": "21-12-2026 13:30:25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.162197014152992,
-          47.26880503385665
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "D213 / Saint-Brevin-les-Pins",
-        "commune": "Saint-Brevin vers Saint-Nazaire",
-        "type_coupure": "Entretien courant",
-        "cause": "Chantier",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Travaux d'entretien courant",
-        "date_heure": "21-12-2026 13:30:25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.2391265750469587,
           47.43590076789928
         ]
@@ -22303,12 +22257,12 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-24T21:05:32.322Z",
+    "generated": "2026-12-25T01:35:00.169Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 636,
+    "total_count": 634,
     "sources": {
       "grist_35": 0,
-      "cd44": 22,
+      "cd44": 20,
       "rennes_metropole": 100
     }
   }
