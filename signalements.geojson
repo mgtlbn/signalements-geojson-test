@@ -98,29 +98,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.1785588952114647,
-          47.298352724383626
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "Pont de saint Nazaire",
-        "commune": "Saint-Nazaire / Saint-Brevin",
-        "type_coupure": "Entretien courant",
-        "cause": "Chantier",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Travaux d'entretien courant",
-        "date_heure": "22-12-2026 14:54:40"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.6743617405076974,
           47.19644470749437
         ]
@@ -137,29 +114,6 @@
         "statut": "Actif",
         "description": "Arrêt cause Ravitaillement",
         "date_heure": "22-12-2026 11:15:07"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.16179216779848,
-          47.26744331238089
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "Pont de st Nazaire",
-        "commune": "St Nazaire / Saint-Brevin",
-        "type_coupure": "Autres",
-        "cause": "Chantier",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Incident technique",
-        "date_heure": "22-12-2026 08:46:33"
       }
     },
     {
@@ -22963,12 +22917,12 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-25T21:28:44.582Z",
+    "generated": "2026-12-26T01:32:32.075Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 652,
+    "total_count": 650,
     "sources": {
       "grist_35": 0,
-      "cd44": 20,
+      "cd44": 18,
       "rennes_metropole": 100
     }
   }
