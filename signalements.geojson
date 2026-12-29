@@ -16,6 +16,29 @@
         "gestionnaire": "CD44",
         "route": "Bacs de Loire",
         "commune": "Liaison : Basse-Indre / Indret",
+        "type_coupure": "Ravitaillement",
+        "cause": "Bacs de Loire",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Arrêt cause Ravitaillement",
+        "date_heure": "29-12-2026 21:30:40"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6743617405076974,
+          47.19644470749437
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "Bacs de Loire",
+        "commune": "Liaison : Basse-Indre / Indret",
         "type_coupure": "Vent fort",
         "cause": "Bacs de Loire",
         "priorite": "Moyenne",
@@ -91,29 +114,6 @@
         "statut": "Actif",
         "description": "Autres",
         "date_heure": "24-12-2026 16:14:11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.6743617405076974,
-          47.19644470749437
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "Bacs de Loire",
-        "commune": "Liaison : Basse-Indre / Indret",
-        "type_coupure": "Ravitaillement",
-        "cause": "Bacs de Loire",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Arrêt cause Ravitaillement",
-        "date_heure": "22-12-2026 11:15:07"
       }
     },
     {
@@ -21879,7 +21879,7 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-29T17:46:39.814Z",
+    "generated": "2026-12-29T23:12:01.981Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
     "total_count": 620,
     "sources": {
