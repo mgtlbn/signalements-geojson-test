@@ -6,6 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.3273982500630468,
+          47.448893785838685
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "D38 / Mouzeil",
+        "commune": "Trans-sur-Erdre / Mouzeil",
+        "type_coupure": "Manifestation sportive",
+        "cause": "Chantier",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Course cycliste",
+        "date_heure": "31-12-2026 08:00:56"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.6743617405076974,
           47.19644470749437
         ]
@@ -45,29 +68,6 @@
         "statut": "Actif",
         "description": "Risque d'arrêt cause Vent fort",
         "date_heure": "28-12-2026 14:16:30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.3273982500630468,
-          47.448893785838685
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "D38 / Mouzeil",
-        "commune": "Trans-sur-Erdre / Mouzeil",
-        "type_coupure": "Manifestation sportive",
-        "cause": "Chantier",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Course cycliste",
-        "date_heure": "24-12-2026 16:14:33"
       }
     },
     {
@@ -20282,7 +20282,7 @@
     }
   ],
   "metadata": {
-    "generated": "2026-12-31T00:36:47.400Z",
+    "generated": "2026-12-31T07:45:47.238Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
     "total_count": 583,
     "sources": {
