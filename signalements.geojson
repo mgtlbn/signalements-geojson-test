@@ -6,6 +6,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.6743617405076974,
+          47.19644470749437
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "Bacs de Loire",
+        "commune": "Liaison : Basse-Indre / Indret",
+        "type_coupure": "Autre",
+        "cause": "Bacs de Loire",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Arrêt cause RISQUE D ARRET - VENT FORT",
+        "date_heure": "01-01-2027 12:24:49"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6743617405076974,
+          47.19644470749437
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "Bacs de Loire",
+        "commune": "Liaison : Basse-Indre / Indret",
+        "type_coupure": "Vent fort",
+        "cause": "Bacs de Loire",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Arrêt cause Vent fort",
+        "date_heure": "01-01-2027 12:18:05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6743617405076974,
+          47.19644470749437
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "Bacs de Loire",
+        "commune": "Liaison : Couëron / Le Pellerin",
+        "type_coupure": "Vent fort",
+        "cause": "Bacs de Loire",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Arrêt cause Vent fort",
+        "date_heure": "01-01-2027 10:12:42"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.2581110792754697,
           47.44201235662435
         ]
@@ -61,29 +130,6 @@
         "source": "CD44",
         "gestionnaire": "CD44",
         "route": "Bacs de Loire",
-        "commune": "Liaison : Couëron / Le Pellerin",
-        "type_coupure": "Vent fort",
-        "cause": "Bacs de Loire",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Risque d'arrêt cause Vent fort",
-        "date_heure": "31-12-2026 12:21:06"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.6743617405076974,
-          47.19644470749437
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "Bacs de Loire",
         "commune": "Liaison : Basse-Indre / Indret",
         "type_coupure": "Ravitaillement",
         "cause": "Bacs de Loire",
@@ -91,29 +137,6 @@
         "statut": "Actif",
         "description": "Arrêt cause Ravitaillement",
         "date_heure": "29-12-2026 21:30:40"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.6743617405076974,
-          47.19644470749437
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "Bacs de Loire",
-        "commune": "Liaison : Basse-Indre / Indret",
-        "type_coupure": "Vent fort",
-        "cause": "Bacs de Loire",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Risque d'arrêt cause Vent fort",
-        "date_heure": "28-12-2026 14:16:30"
       }
     },
     {
@@ -529,166 +552,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.809508088680192,
-            48.11952060533902
-          ],
-          [
-            -1.809677194728801,
-            48.11939813603221
-          ],
-          [
-            -1.809965839860184,
-            48.11914461900285
-          ],
-          [
-            -1.810053539678749,
-            48.11905828279225
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "4 la Croix Labbé",
-        "commune": "35131 - l'Hermitage",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-14T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.80649323384354,
-            48.11871603343192
-          ],
-          [
-            -1.806699560596601,
-            48.11875901154277
-          ],
-          [
-            -1.807101357359183,
-            48.11888160598635
-          ],
-          [
-            -1.807570966773923,
-            48.11905363436116
-          ],
-          [
-            -1.807951207320974,
-            48.11919292288884
-          ],
-          [
-            -1.808169962097381,
-            48.11925758811745
-          ],
-          [
-            -1.80833635630102,
-            48.119292418530584
-          ],
-          [
-            -1.808648822820235,
-            48.119334112746515
-          ],
-          [
-            -1.809039815524332,
-            48.11938628386808
-          ],
-          [
-            -1.809305235615295,
-            48.11943609522634
-          ],
-          [
-            -1.809508088680192,
-            48.11952060533902
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "4 la Croix Labbé",
-        "commune": "35131 - l'Hermitage",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-14T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.806381084888686,
-            48.11869267231637
-          ],
-          [
-            -1.80649323384354,
-            48.11871603343192
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-2",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "4 la Croix Labbé",
-        "commune": "35131 - l'Hermitage",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-14T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.809508088680192,
-            48.11952060533902
-          ],
-          [
-            -1.809895443907315,
-            48.1197051253513
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-3",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "4 la Croix Labbé",
-        "commune": "35131 - l'Hermitage",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-14T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             -1.716854069605795,
             48.119861521800324
           ],
@@ -1084,6 +947,1601 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.651922084561859,
+            48.128890103591516
+          ],
+          [
+            -1.651916091359537,
+            48.12912487041882
+          ],
+          [
+            -1.651871408422025,
+            48.130479415824425
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651884977515602,
+            48.13490812646838
+          ],
+          [
+            -1.651897341442779,
+            48.13503259425925
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651871408422025,
+            48.130479415824425
+          ],
+          [
+            -1.651869441468501,
+            48.13053904141453
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-2",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651877991056596,
+            48.12775539673479
+          ],
+          [
+            -1.651965218146322,
+            48.127809532985445
+          ],
+          [
+            -1.651992088199925,
+            48.127845368669256
+          ],
+          [
+            -1.652003688576277,
+            48.12788604451885
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-3",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652116218629004,
+            48.13501898094391
+          ],
+          [
+            -1.652040509355382,
+            48.135037720929226
+          ],
+          [
+            -1.651982162950702,
+            48.13506837344953
+          ],
+          [
+            -1.65197527133779,
+            48.135088915893824
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-4",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651897341442779,
+            48.13503259425925
+          ],
+          [
+            -1.651915694976754,
+            48.13540392237477
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-5",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.65197527133779,
+            48.135088915893824
+          ],
+          [
+            -1.651965615552892,
+            48.13511769940675
+          ],
+          [
+            -1.651966879949704,
+            48.13515855602633
+          ],
+          [
+            -1.651989327319326,
+            48.13519846592235
+          ],
+          [
+            -1.652027444256523,
+            48.13523152489104
+          ],
+          [
+            -1.652087898003768,
+            48.13525106582717
+          ],
+          [
+            -1.652151636120833,
+            48.135254795609306
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-6",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.65225815259059,
+            48.137423734688625
+          ],
+          [
+            -1.652259438965697,
+            48.13749127414736
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-7",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652151636120833,
+            48.135254795609306
+          ],
+          [
+            -1.652156547830347,
+            48.13533307859582
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-8",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652092371922884,
+            48.1295240283625
+          ],
+          [
+            -1.652054051445726,
+            48.13046577457292
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-9",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652259438965697,
+            48.13749127414736
+          ],
+          [
+            -1.652267300181604,
+            48.13790389552409
+          ],
+          [
+            -1.652311074543542,
+            48.138075667819706
+          ],
+          [
+            -1.652342644465822,
+            48.138128634438
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-10",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651862269861807,
+            48.13407881647855
+          ],
+          [
+            -1.651769019523745,
+            48.134083144228434
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-11",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652003106998752,
+            48.12805584173305
+          ],
+          [
+            -1.652000971106203,
+            48.12814585297152
+          ],
+          [
+            -1.6519920225394,
+            48.12843712960458
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-12",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651936928885339,
+            48.13243886496024
+          ],
+          [
+            -1.651885082547562,
+            48.1324854159696
+          ],
+          [
+            -1.651848312666417,
+            48.13290700950942
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-13",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651897341442779,
+            48.13503259425925
+          ],
+          [
+            -1.65197527133779,
+            48.135088915893824
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-14",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652054051445726,
+            48.13046577457292
+          ],
+          [
+            -1.652007394195009,
+            48.131386554998606
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-15",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652306932888099,
+            48.13512903573637
+          ],
+          [
+            -1.65229088871216,
+            48.13508102778395
+          ],
+          [
+            -1.652253067058982,
+            48.135052732532856
+          ],
+          [
+            -1.652194598189883,
+            48.135028335843664
+          ],
+          [
+            -1.652116218629004,
+            48.13501898094391
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-16",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652172059061964,
+            48.13557742028176
+          ],
+          [
+            -1.652206339990791,
+            48.1361174128981
+          ],
+          [
+            -1.652256246643403,
+            48.137322083045376
+          ],
+          [
+            -1.65225815259059,
+            48.137423734688625
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-17",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651841430421651,
+            48.131388146625426
+          ],
+          [
+            -1.651823565936903,
+            48.13192966222395
+          ],
+          [
+            -1.652006454770916,
+            48.13211799954331
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-18",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652003688576277,
+            48.12788604451885
+          ],
+          [
+            -1.652006506481144,
+            48.127912578917645
+          ],
+          [
+            -1.652003106998752,
+            48.12805584173305
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-19",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652124368588268,
+            48.12788155626667
+          ],
+          [
+            -1.652109953955336,
+            48.12796191812259
+          ],
+          [
+            -1.652107676398771,
+            48.12802398718789
+          ],
+          [
+            -1.652124857570195,
+            48.12810818926522
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-20",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.6519920225394,
+            48.12843712960458
+          ],
+          [
+            -1.651919447598696,
+            48.12862519253053
+          ],
+          [
+            -1.651922084561859,
+            48.128890103591516
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-21",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652115808211762,
+            48.12896534518171
+          ],
+          [
+            -1.652092371922884,
+            48.1295240283625
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-22",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651798143990521,
+            48.1338675945325
+          ],
+          [
+            -1.651827722651459,
+            48.13392208252007
+          ],
+          [
+            -1.651859924755536,
+            48.13405283126565
+          ],
+          [
+            -1.651862269861807,
+            48.13407881647855
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-23",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652156547830347,
+            48.13533307859582
+          ],
+          [
+            -1.652172059061964,
+            48.13557742028176
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-24",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652050348299068,
+            48.13246507249561
+          ],
+          [
+            -1.652099529666466,
+            48.13379900069578
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-25",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651968130511402,
+            48.135712125144636
+          ],
+          [
+            -1.65200772991801,
+            48.13579376205073
+          ],
+          [
+            -1.652129939217627,
+            48.137351850789976
+          ],
+          [
+            -1.652103797423932,
+            48.13736832311262
+          ],
+          [
+            -1.652128928561766,
+            48.137493705442864
+          ],
+          [
+            -1.652259438965697,
+            48.13749127414736
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-26",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652172059061964,
+            48.13557742028176
+          ],
+          [
+            -1.652123030559767,
+            48.135591793365634
+          ],
+          [
+            -1.651968130511402,
+            48.135712125144636
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-27",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651869441468501,
+            48.13053904141453
+          ],
+          [
+            -1.651841430421651,
+            48.131388146625426
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-28",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651862269861807,
+            48.13407881647855
+          ],
+          [
+            -1.651902098219431,
+            48.13452013503417
+          ],
+          [
+            -1.651860173490529,
+            48.13465843437346
+          ],
+          [
+            -1.651884977515602,
+            48.13490812646838
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-29",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651915694976754,
+            48.13540392237477
+          ],
+          [
+            -1.651927130869494,
+            48.135635290149956
+          ],
+          [
+            -1.651968130511402,
+            48.135712125144636
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-30",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652130484616922,
+            48.12859321962139
+          ],
+          [
+            -1.652115808211762,
+            48.12896534518171
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-31",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.6519920225394,
+            48.12843712960458
+          ],
+          [
+            -1.651988310465884,
+            48.128557957180334
+          ],
+          [
+            -1.652050960088045,
+            48.128773455939594
+          ],
+          [
+            -1.652115808211762,
+            48.12896534518171
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-32",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651884977515602,
+            48.13490812646838
+          ],
+          [
+            -1.651794721010406,
+            48.13491057786323
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-33",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652124857570195,
+            48.12810818926522
+          ],
+          [
+            -1.652151904294267,
+            48.12829581997988
+          ],
+          [
+            -1.652130484616922,
+            48.12859321962139
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-34",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652054051445726,
+            48.13046577457292
+          ],
+          [
+            -1.651871408422025,
+            48.130479415824425
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-35",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652007394195009,
+            48.131386554998606
+          ],
+          [
+            -1.651841430421651,
+            48.131388146625426
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-36",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652006454770916,
+            48.13211799954331
+          ],
+          [
+            -1.652013458332559,
+            48.1322553223682
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-37",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.651848312666417,
+            48.13290700950942
+          ],
+          [
+            -1.651822665397787,
+            48.13363997123898
+          ],
+          [
+            -1.651797199503401,
+            48.13365921491201
+          ],
+          [
+            -1.651798143990521,
+            48.1338675945325
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-38",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652099529666466,
+            48.13379900069578
+          ],
+          [
+            -1.652120618867818,
+            48.13448159582056
+          ],
+          [
+            -1.652098976896814,
+            48.13462510756533
+          ],
+          [
+            -1.652116218629004,
+            48.13501898094391
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-39",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652007394195009,
+            48.131386554998606
+          ],
+          [
+            -1.651986818150566,
+            48.13157264751405
+          ],
+          [
+            -1.652003622326022,
+            48.13206983338045
+          ],
+          [
+            -1.652006454770916,
+            48.13211799954331
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-40",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652151636120833,
+            48.135254795609306
+          ],
+          [
+            -1.652239006077957,
+            48.13523549388608
+          ],
+          [
+            -1.652274448614354,
+            48.135212074872626
+          ],
+          [
+            -1.652302066012359,
+            48.13517951126393
+          ],
+          [
+            -1.652306932888099,
+            48.13512903573637
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-41",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.652165016212189,
+            48.12772596397324
+          ],
+          [
+            -1.65213007036793,
+            48.12780286546311
+          ],
+          [
+            -1.652124368588268,
+            48.12788155626667
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-42",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Gayeulles",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de tourner",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
+        "date_heure": "2026-12-11T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.809508088680192,
+            48.11952060533902
+          ],
+          [
+            -1.809677194728801,
+            48.11939813603221
+          ],
+          [
+            -1.809965839860184,
+            48.11914461900285
+          ],
+          [
+            -1.810053539678749,
+            48.11905828279225
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "4 la Croix Labbé",
+        "commune": "35131 - l'Hermitage",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-14T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.80649323384354,
+            48.11871603343192
+          ],
+          [
+            -1.806699560596601,
+            48.11875901154277
+          ],
+          [
+            -1.807101357359183,
+            48.11888160598635
+          ],
+          [
+            -1.807570966773923,
+            48.11905363436116
+          ],
+          [
+            -1.807951207320974,
+            48.11919292288884
+          ],
+          [
+            -1.808169962097381,
+            48.11925758811745
+          ],
+          [
+            -1.80833635630102,
+            48.119292418530584
+          ],
+          [
+            -1.808648822820235,
+            48.119334112746515
+          ],
+          [
+            -1.809039815524332,
+            48.11938628386808
+          ],
+          [
+            -1.809305235615295,
+            48.11943609522634
+          ],
+          [
+            -1.809508088680192,
+            48.11952060533902
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "4 la Croix Labbé",
+        "commune": "35131 - l'Hermitage",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-14T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.806381084888686,
+            48.11869267231637
+          ],
+          [
+            -1.80649323384354,
+            48.11871603343192
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-2",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "4 la Croix Labbé",
+        "commune": "35131 - l'Hermitage",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-14T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.809508088680192,
+            48.11952060533902
+          ],
+          [
+            -1.809895443907315,
+            48.1197051253513
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-3",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "4 la Croix Labbé",
+        "commune": "35131 - l'Hermitage",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-14T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.73704004644263,
             48.14389113653026
           ],
@@ -1231,6 +2689,91 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.698045082439038,
+            48.13511939894517
+          ],
+          [
+            -1.698778082651468,
+            48.13478464506579
+          ],
+          [
+            -1.698969416881268,
+            48.1346941053207
+          ],
+          [
+            -1.699108494993924,
+            48.13453188119883
+          ],
+          [
+            -1.699211405604215,
+            48.13444176864689
+          ],
+          [
+            -1.699329314185891,
+            48.13439113438345
+          ],
+          [
+            -1.699979876969511,
+            48.134307284343386
+          ],
+          [
+            -1.700276624856707,
+            48.13427226960708
+          ],
+          [
+            -1.700748236111062,
+            48.13421662020757
+          ],
+          [
+            -1.700877835711348,
+            48.134201327294235
+          ],
+          [
+            -1.701489786278674,
+            48.134129114279276
+          ],
+          [
+            -1.702147422839544,
+            48.134049557225005
+          ],
+          [
+            -1.702467666460377,
+            48.13401081456299
+          ],
+          [
+            -1.70252591221606,
+            48.13400376796655
+          ],
+          [
+            -1.70260864546289,
+            48.133973658595856
+          ],
+          [
+            -1.703206741362794,
+            48.13345324596689
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "sur la piste cyclable Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à l'Avenue André Malraux",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Circulation interdite",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "",
+        "date_heure": "2024-12-31T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.825993908470783,
             48.114340741580676
           ],
@@ -1350,120 +2893,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.698045082439038,
-            48.13511939894517
-          ],
-          [
-            -1.698778082651468,
-            48.13478464506579
-          ],
-          [
-            -1.698969416881268,
-            48.1346941053207
-          ],
-          [
-            -1.699108494993924,
-            48.13453188119883
-          ],
-          [
-            -1.699211405604215,
-            48.13444176864689
-          ],
-          [
-            -1.699329314185891,
-            48.13439113438345
-          ],
-          [
-            -1.699979876969511,
-            48.134307284343386
-          ],
-          [
-            -1.700276624856707,
-            48.13427226960708
-          ],
-          [
-            -1.700748236111062,
-            48.13421662020757
-          ],
-          [
-            -1.700877835711348,
-            48.134201327294235
-          ],
-          [
-            -1.701489786278674,
-            48.134129114279276
-          ],
-          [
-            -1.702147422839544,
-            48.134049557225005
-          ],
-          [
-            -1.702467666460377,
-            48.13401081456299
-          ],
-          [
-            -1.70252591221606,
-            48.13400376796655
-          ],
-          [
-            -1.70260864546289,
-            48.133973658595856
-          ],
-          [
-            -1.703206741362794,
-            48.13345324596689
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "sur la piste cyclable Avenue Jacqueline de Romilly, de l'Avenue Germaine Dulac jusqu'à l'Avenue André Malraux",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Circulation interdite",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "",
-        "date_heure": "2024-12-31T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.6814258716753,
-            48.12117914832609
-          ],
-          [
-            -1.681264044384826,
-            48.12130609262607
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "10 Canal Saint-Martin sur le parking",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "D'installation d'une Base vie et zone d'une zone de  stockage pour les entreprises intervenantes sur le chantier d'aménagement de voirie rue de l'Hotel Dieu et la rue de Saint Malo",
-        "date_heure": "2026-09-28T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             -1.707241688455157,
             48.01017219465747
           ],
@@ -1567,6 +2996,93 @@
         "statut": "Actif",
         "description": "de réfection de chaussée",
         "date_heure": "2026-12-10T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.6814258716753,
+            48.12117914832609
+          ],
+          [
+            -1.681264044384826,
+            48.12130609262607
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "10 Canal Saint-Martin sur le parking",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "D'installation d'une Base vie et zone d'une zone de  stockage pour les entreprises intervenantes sur le chantier d'aménagement de voirie rue de l'Hotel Dieu et la rue de Saint Malo",
+        "date_heure": "2026-09-28T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.715957388130579,
+            48.107452838455096
+          ],
+          [
+            -1.707402189869332,
+            48.109392178183896
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue de Lorient, du Quai Eric Tabarly jusqu'au Boulevard Marbeuf",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "",
+        "date_heure": "2026-12-31T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.707430742801459,
+            48.109541191772976
+          ],
+          [
+            -1.7161141258349,
+            48.10763344126718
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue de Lorient, du Quai Eric Tabarly jusqu'au Boulevard Marbeuf",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "",
+        "date_heure": "2026-12-31T00:00:00+00:00"
       }
     },
     {
@@ -3271,6 +4787,76 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.794501573836465,
+            48.10009525214507
+          ],
+          [
+            -1.794453883358398,
+            48.09998729339463
+          ],
+          [
+            -1.794428191094077,
+            48.09977774304638
+          ],
+          [
+            -1.794309710410309,
+            48.0988113940145
+          ],
+          [
+            -1.794276211024497,
+            48.09865403105826
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Bruyères, de la Rue du Docteur Wagner jusqu'à l'Avenue des Erables",
+        "commune": "35240 - le Rheu",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages d'eaux pluviales",
+        "date_heure": "2026-11-16T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.794276211024497,
+            48.09865403105826
+          ],
+          [
+            -1.794184891228342,
+            48.09779363666677
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Avenue des Bruyères, de la Rue du Docteur Wagner jusqu'à l'Avenue des Erables",
+        "commune": "35240 - le Rheu",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages d'eaux pluviales",
+        "date_heure": "2026-11-16T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "Point",
         "coordinates": [
           -1.6541393120761618,
@@ -4884,6 +6470,39 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.656553201796128,
+            48.1294153129489
+          ],
+          [
+            -1.656699122979424,
+            48.129184450834785
+          ],
+          [
+            -1.657443138015743,
+            48.12798012617286
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Guy Ropartz, de la Rue Marcel Brossier jusqu'à l'Avenue de Rochester",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de réaménagement de voirie",
+        "date_heure": "2026-12-14T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.69291753747086,
             48.13328959512795
           ],
@@ -5020,109 +6639,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.656553201796128,
-            48.1294153129489
-          ],
-          [
-            -1.656699122979424,
-            48.129184450834785
-          ],
-          [
-            -1.657443138015743,
-            48.12798012617286
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Guy Ropartz, de la Rue Marcel Brossier jusqu'à l'Avenue de Rochester",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de réaménagement de voirie",
-        "date_heure": "2026-12-14T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.794501573836465,
-            48.10009525214507
-          ],
-          [
-            -1.794453883358398,
-            48.09998729339463
-          ],
-          [
-            -1.794428191094077,
-            48.09977774304638
-          ],
-          [
-            -1.794309710410309,
-            48.0988113940145
-          ],
-          [
-            -1.794276211024497,
-            48.09865403105826
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Bruyères, de la Rue du Docteur Wagner jusqu'à l'Avenue des Erables",
-        "commune": "35240 - le Rheu",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'eaux pluviales",
-        "date_heure": "2026-11-16T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.794276211024497,
-            48.09865403105826
-          ],
-          [
-            -1.794184891228342,
-            48.09779363666677
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Bruyères, de la Rue du Docteur Wagner jusqu'à l'Avenue des Erables",
-        "commune": "35240 - le Rheu",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages d'eaux pluviales",
-        "date_heure": "2026-11-16T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             -1.680122040887102,
             48.10987880254535
           ],
@@ -5148,6 +6664,39 @@
         "statut": "Actif",
         "description": "conforetement de la dalle République, pour le compte de Barthélémy, Marc SA, Bouygue ES",
         "date_heure": "2026-07-06T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.678570318293718,
+            48.101640895713125
+          ],
+          [
+            -1.678591666454645,
+            48.10176797982388
+          ],
+          [
+            -1.676485212781493,
+            48.10204192253365
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Louis Blériot",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Mise en impasse",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de construction de bâtiment",
+        "date_heure": "2024-12-04T00:00:00+00:00"
       }
     },
     {
@@ -5600,39 +7149,6 @@
         "statut": "Actif",
         "description": "sur réseaux ou ouvrages électriques",
         "date_heure": "2026-12-09T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.678570318293718,
-            48.101640895713125
-          ],
-          [
-            -1.678591666454645,
-            48.10176797982388
-          ],
-          [
-            -1.676485212781493,
-            48.10204192253365
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Louis Blériot",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Mise en impasse",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2024-12-04T00:00:00+00:00"
       }
     },
     {
@@ -6843,64 +8359,6 @@
         "statut": "Actif",
         "description": "sur réseaux ou ouvrages de fibre optique",
         "date_heure": "2026-12-07T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.715957388130579,
-            48.107452838455096
-          ],
-          [
-            -1.707402189869332,
-            48.109392178183896
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue de Lorient, du Quai Eric Tabarly jusqu'au Boulevard Marbeuf",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "",
-        "date_heure": "2026-12-31T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.707430742801459,
-            48.109541191772976
-          ],
-          [
-            -1.7161141258349,
-            48.10763344126718
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue de Lorient, du Quai Eric Tabarly jusqu'au Boulevard Marbeuf",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "",
-        "date_heure": "2026-12-31T00:00:00+00:00"
       }
     },
     {
@@ -8361,1441 +9819,6 @@
         "statut": "Actif",
         "description": "de suppression du passage à niveau n°4",
         "date_heure": "2026-12-01T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651922084561859,
-            48.128890103591516
-          ],
-          [
-            -1.651916091359537,
-            48.12912487041882
-          ],
-          [
-            -1.651871408422025,
-            48.130479415824425
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651884977515602,
-            48.13490812646838
-          ],
-          [
-            -1.651897341442779,
-            48.13503259425925
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651871408422025,
-            48.130479415824425
-          ],
-          [
-            -1.651869441468501,
-            48.13053904141453
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-2",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651877991056596,
-            48.12775539673479
-          ],
-          [
-            -1.651965218146322,
-            48.127809532985445
-          ],
-          [
-            -1.651992088199925,
-            48.127845368669256
-          ],
-          [
-            -1.652003688576277,
-            48.12788604451885
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-3",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652116218629004,
-            48.13501898094391
-          ],
-          [
-            -1.652040509355382,
-            48.135037720929226
-          ],
-          [
-            -1.651982162950702,
-            48.13506837344953
-          ],
-          [
-            -1.65197527133779,
-            48.135088915893824
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-4",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651897341442779,
-            48.13503259425925
-          ],
-          [
-            -1.651915694976754,
-            48.13540392237477
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-5",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.65197527133779,
-            48.135088915893824
-          ],
-          [
-            -1.651965615552892,
-            48.13511769940675
-          ],
-          [
-            -1.651966879949704,
-            48.13515855602633
-          ],
-          [
-            -1.651989327319326,
-            48.13519846592235
-          ],
-          [
-            -1.652027444256523,
-            48.13523152489104
-          ],
-          [
-            -1.652087898003768,
-            48.13525106582717
-          ],
-          [
-            -1.652151636120833,
-            48.135254795609306
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-6",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.65225815259059,
-            48.137423734688625
-          ],
-          [
-            -1.652259438965697,
-            48.13749127414736
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-7",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652151636120833,
-            48.135254795609306
-          ],
-          [
-            -1.652156547830347,
-            48.13533307859582
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-8",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652092371922884,
-            48.1295240283625
-          ],
-          [
-            -1.652054051445726,
-            48.13046577457292
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-9",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652259438965697,
-            48.13749127414736
-          ],
-          [
-            -1.652267300181604,
-            48.13790389552409
-          ],
-          [
-            -1.652311074543542,
-            48.138075667819706
-          ],
-          [
-            -1.652342644465822,
-            48.138128634438
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-10",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651862269861807,
-            48.13407881647855
-          ],
-          [
-            -1.651769019523745,
-            48.134083144228434
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-11",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652003106998752,
-            48.12805584173305
-          ],
-          [
-            -1.652000971106203,
-            48.12814585297152
-          ],
-          [
-            -1.6519920225394,
-            48.12843712960458
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-12",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651936928885339,
-            48.13243886496024
-          ],
-          [
-            -1.651885082547562,
-            48.1324854159696
-          ],
-          [
-            -1.651848312666417,
-            48.13290700950942
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-13",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651897341442779,
-            48.13503259425925
-          ],
-          [
-            -1.65197527133779,
-            48.135088915893824
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-14",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652054051445726,
-            48.13046577457292
-          ],
-          [
-            -1.652007394195009,
-            48.131386554998606
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-15",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652306932888099,
-            48.13512903573637
-          ],
-          [
-            -1.65229088871216,
-            48.13508102778395
-          ],
-          [
-            -1.652253067058982,
-            48.135052732532856
-          ],
-          [
-            -1.652194598189883,
-            48.135028335843664
-          ],
-          [
-            -1.652116218629004,
-            48.13501898094391
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-16",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652172059061964,
-            48.13557742028176
-          ],
-          [
-            -1.652206339990791,
-            48.1361174128981
-          ],
-          [
-            -1.652256246643403,
-            48.137322083045376
-          ],
-          [
-            -1.65225815259059,
-            48.137423734688625
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-17",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651841430421651,
-            48.131388146625426
-          ],
-          [
-            -1.651823565936903,
-            48.13192966222395
-          ],
-          [
-            -1.652006454770916,
-            48.13211799954331
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-18",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652003688576277,
-            48.12788604451885
-          ],
-          [
-            -1.652006506481144,
-            48.127912578917645
-          ],
-          [
-            -1.652003106998752,
-            48.12805584173305
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-19",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652124368588268,
-            48.12788155626667
-          ],
-          [
-            -1.652109953955336,
-            48.12796191812259
-          ],
-          [
-            -1.652107676398771,
-            48.12802398718789
-          ],
-          [
-            -1.652124857570195,
-            48.12810818926522
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-20",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.6519920225394,
-            48.12843712960458
-          ],
-          [
-            -1.651919447598696,
-            48.12862519253053
-          ],
-          [
-            -1.651922084561859,
-            48.128890103591516
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-21",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652115808211762,
-            48.12896534518171
-          ],
-          [
-            -1.652092371922884,
-            48.1295240283625
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-22",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651798143990521,
-            48.1338675945325
-          ],
-          [
-            -1.651827722651459,
-            48.13392208252007
-          ],
-          [
-            -1.651859924755536,
-            48.13405283126565
-          ],
-          [
-            -1.651862269861807,
-            48.13407881647855
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-23",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652156547830347,
-            48.13533307859582
-          ],
-          [
-            -1.652172059061964,
-            48.13557742028176
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-24",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652050348299068,
-            48.13246507249561
-          ],
-          [
-            -1.652099529666466,
-            48.13379900069578
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-25",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651968130511402,
-            48.135712125144636
-          ],
-          [
-            -1.65200772991801,
-            48.13579376205073
-          ],
-          [
-            -1.652129939217627,
-            48.137351850789976
-          ],
-          [
-            -1.652103797423932,
-            48.13736832311262
-          ],
-          [
-            -1.652128928561766,
-            48.137493705442864
-          ],
-          [
-            -1.652259438965697,
-            48.13749127414736
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-26",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652172059061964,
-            48.13557742028176
-          ],
-          [
-            -1.652123030559767,
-            48.135591793365634
-          ],
-          [
-            -1.651968130511402,
-            48.135712125144636
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-27",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651869441468501,
-            48.13053904141453
-          ],
-          [
-            -1.651841430421651,
-            48.131388146625426
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-28",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651862269861807,
-            48.13407881647855
-          ],
-          [
-            -1.651902098219431,
-            48.13452013503417
-          ],
-          [
-            -1.651860173490529,
-            48.13465843437346
-          ],
-          [
-            -1.651884977515602,
-            48.13490812646838
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-29",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651915694976754,
-            48.13540392237477
-          ],
-          [
-            -1.651927130869494,
-            48.135635290149956
-          ],
-          [
-            -1.651968130511402,
-            48.135712125144636
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-30",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652130484616922,
-            48.12859321962139
-          ],
-          [
-            -1.652115808211762,
-            48.12896534518171
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-31",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.6519920225394,
-            48.12843712960458
-          ],
-          [
-            -1.651988310465884,
-            48.128557957180334
-          ],
-          [
-            -1.652050960088045,
-            48.128773455939594
-          ],
-          [
-            -1.652115808211762,
-            48.12896534518171
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-32",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651884977515602,
-            48.13490812646838
-          ],
-          [
-            -1.651794721010406,
-            48.13491057786323
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-33",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652124857570195,
-            48.12810818926522
-          ],
-          [
-            -1.652151904294267,
-            48.12829581997988
-          ],
-          [
-            -1.652130484616922,
-            48.12859321962139
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-34",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652054051445726,
-            48.13046577457292
-          ],
-          [
-            -1.651871408422025,
-            48.130479415824425
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-35",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652007394195009,
-            48.131386554998606
-          ],
-          [
-            -1.651841430421651,
-            48.131388146625426
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-36",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652006454770916,
-            48.13211799954331
-          ],
-          [
-            -1.652013458332559,
-            48.1322553223682
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-37",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.651848312666417,
-            48.13290700950942
-          ],
-          [
-            -1.651822665397787,
-            48.13363997123898
-          ],
-          [
-            -1.651797199503401,
-            48.13365921491201
-          ],
-          [
-            -1.651798143990521,
-            48.1338675945325
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-38",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652099529666466,
-            48.13379900069578
-          ],
-          [
-            -1.652120618867818,
-            48.13448159582056
-          ],
-          [
-            -1.652098976896814,
-            48.13462510756533
-          ],
-          [
-            -1.652116218629004,
-            48.13501898094391
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-39",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652007394195009,
-            48.131386554998606
-          ],
-          [
-            -1.651986818150566,
-            48.13157264751405
-          ],
-          [
-            -1.652003622326022,
-            48.13206983338045
-          ],
-          [
-            -1.652006454770916,
-            48.13211799954331
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-40",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652151636120833,
-            48.135254795609306
-          ],
-          [
-            -1.652239006077957,
-            48.13523549388608
-          ],
-          [
-            -1.652274448614354,
-            48.135212074872626
-          ],
-          [
-            -1.652302066012359,
-            48.13517951126393
-          ],
-          [
-            -1.652306932888099,
-            48.13512903573637
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-41",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.652165016212189,
-            48.12772596397324
-          ],
-          [
-            -1.65213007036793,
-            48.12780286546311
-          ],
-          [
-            -1.652124368588268,
-            48.12788155626667
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-42",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Avenue des Gayeulles",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de tourner",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "suite aux travaux de la rue Guy Ropartz pour la circulation du réseau de transport du  PEM",
-        "date_heure": "2026-12-11T00:00:00+00:00"
       }
     },
     {
@@ -15096,35 +15119,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.674030295960167,
-            48.09456177009949
-          ],
-          [
-            -1.673883213299815,
-            48.094570882405286
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "face au 40 Rue Marcel Sembat",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Rétrécissement temporaire de largeur de voie",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "de construction de bâtiment",
-        "date_heure": "2026-10-12T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             -1.692633393313618,
             48.08768455510715
           ],
@@ -15154,6 +15148,35 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.674030295960167,
+            48.09456177009949
+          ],
+          [
+            -1.673883213299815,
+            48.094570882405286
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "face au 40 Rue Marcel Sembat",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "de construction de bâtiment",
+        "date_heure": "2026-10-12T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.681855658823821,
             48.093264657637164
           ],
@@ -15175,6 +15198,43 @@
         "statut": "Actif",
         "description": "de réparation de fuite de chauffage",
         "date_heure": "2026-12-23T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.650409967061168,
+            48.076499387333904
+          ],
+          [
+            -1.65010412826484,
+            48.07649228819253
+          ],
+          [
+            -1.649779654788347,
+            48.07652369511438
+          ],
+          [
+            -1.649630190592468,
+            48.07654578856878
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "11 le Hameau du Cormier",
+        "commune": "35206 - Noyal-Châtillon-sur-Seiche",
+        "type_coupure": "Rétrécissement temporaire de largeur de voie",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages de télécommunications",
+        "date_heure": "2026-12-28T00:00:00+00:00"
       }
     },
     {
@@ -15861,6 +15921,72 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.698195796908773,
+            48.10512679147498
+          ],
+          [
+            -1.698222895892205,
+            48.10444826414165
+          ],
+          [
+            -1.6982007714489,
+            48.104415107072334
+          ],
+          [
+            -1.69738976110852,
+            48.103605277669814
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-0",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Alexandre Duval, du Boulevard Voltaire jusqu'à la Rue Clémence Royer",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-15T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.69738976110852,
+            48.103605277669814
+          ],
+          [
+            -1.697085397064908,
+            48.103594375350866
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rm-undefined-1",
+        "source": "Rennes Métropole",
+        "gestionnaire": "Rennes Métropole",
+        "route": "Rue Alexandre Duval, du Boulevard Voltaire jusqu'à la Rue Clémence Royer",
+        "commune": "35238 - Rennes",
+        "type_coupure": "Interdiction de stationnement",
+        "cause": "Travaux",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "sur réseaux ou ouvrages électriques",
+        "date_heure": "2026-12-15T00:00:00+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.679281308015099,
             48.11726058054757
           ],
@@ -16002,72 +16128,6 @@
         "statut": "Actif",
         "description": "de réaménagement de voirie par les entreprises KERAVIS,SOGEA,SPIE,CITYS MEDIA,BBGO,EBR",
         "date_heure": "2026-09-28T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.698195796908773,
-            48.10512679147498
-          ],
-          [
-            -1.698222895892205,
-            48.10444826414165
-          ],
-          [
-            -1.6982007714489,
-            48.104415107072334
-          ],
-          [
-            -1.69738976110852,
-            48.103605277669814
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-0",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Alexandre Duval, du Boulevard Voltaire jusqu'à la Rue Clémence Royer",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-15T00:00:00+00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.69738976110852,
-            48.103605277669814
-          ],
-          [
-            -1.697085397064908,
-            48.103594375350866
-          ]
-        ]
-      },
-      "properties": {
-        "id": "rm-undefined-1",
-        "source": "Rennes Métropole",
-        "gestionnaire": "Rennes Métropole",
-        "route": "Rue Alexandre Duval, du Boulevard Voltaire jusqu'à la Rue Clémence Royer",
-        "commune": "35238 - Rennes",
-        "type_coupure": "Interdiction de stationnement",
-        "cause": "Travaux",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "sur réseaux ou ouvrages électriques",
-        "date_heure": "2026-12-15T00:00:00+00:00"
       }
     },
     {
@@ -16357,13 +16417,13 @@
     }
   ],
   "metadata": {
-    "generated": "2027-01-01T03:02:54.082Z",
+    "generated": "2027-01-01T11:42:06.928Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 476,
+    "total_count": 478,
     "sources": {
       "grist_35": 0,
-      "cd44": 17,
-      "rennes_metropole": 69
+      "cd44": 18,
+      "rennes_metropole": 70
     }
   }
 }
