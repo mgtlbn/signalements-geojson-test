@@ -15,6 +15,52 @@
         "source": "CD44",
         "gestionnaire": "CD44",
         "route": "Bacs de Loire",
+        "commune": "Liaison : Couëron / Le Pellerin",
+        "type_coupure": "Vent fort",
+        "cause": "Bacs de Loire",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Arrêt cause Vent fort",
+        "date_heure": "01-01-2027 16:31:13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6743617405076974,
+          47.19644470749437
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "Bacs de Loire",
+        "commune": "Liaison : Basse-Indre / Indret",
+        "type_coupure": "Houle",
+        "cause": "Bacs de Loire",
+        "priorite": "Moyenne",
+        "statut": "Actif",
+        "description": "Arrêt cause Houle",
+        "date_heure": "01-01-2027 16:04:42"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6743617405076974,
+          47.19644470749437
+        ]
+      },
+      "properties": {
+        "id": "cd44-undefined",
+        "source": "CD44",
+        "gestionnaire": "CD44",
+        "route": "Bacs de Loire",
         "commune": "Liaison : Basse-Indre / Indret",
         "type_coupure": "Autre",
         "cause": "Bacs de Loire",
@@ -45,29 +91,6 @@
         "statut": "Actif",
         "description": "Arrêt cause Vent fort",
         "date_heure": "01-01-2027 12:18:05"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.6743617405076974,
-          47.19644470749437
-        ]
-      },
-      "properties": {
-        "id": "cd44-undefined",
-        "source": "CD44",
-        "gestionnaire": "CD44",
-        "route": "Bacs de Loire",
-        "commune": "Liaison : Couëron / Le Pellerin",
-        "type_coupure": "Vent fort",
-        "cause": "Bacs de Loire",
-        "priorite": "Moyenne",
-        "statut": "Actif",
-        "description": "Arrêt cause Vent fort",
-        "date_heure": "01-01-2027 10:12:42"
       }
     },
     {
@@ -16417,12 +16440,12 @@
     }
   ],
   "metadata": {
-    "generated": "2027-01-01T11:42:06.928Z",
+    "generated": "2027-01-01T19:32:16.232Z",
     "source": "Fusion Grist 35 + CD44 + Rennes Métropole",
-    "total_count": 478,
+    "total_count": 479,
     "sources": {
       "grist_35": 0,
-      "cd44": 18,
+      "cd44": 19,
       "rennes_metropole": 70
     }
   }
